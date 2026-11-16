@@ -1,0 +1,99 @@
+country,survey_name,survey_acronym
+Australia,Income Distribution Survey,IDS-LIS
+Australia,Income and Housing Survey,IHS-LIS
+Australia,Survey of Income and Housing (SIH),SIH-LIS
+Australia,Survey of Income and Housing (SIH) and Household Expenditure Survey (HES),SIH-HES-LIS
+Australia,Survey of Income and Housing Costs and Amenities,SIHCA-LIS
+Austria,European Community Household Panel (ECHP),ECHP-LIS
+Austria,Survey on Income and Living Conditions (SILC),SILC-LIS
+Belgium,Panel Study on Belgian Households (PSBH) / European Community Household Panel (ECHP),PSBH-ECHP-LIS
+Belgium,Socio-Economic Panel (SEP),SEP-LIS
+Belgium,Survey on Income and Living Conditions (SILC),SILC-LIS
+Brazil,National Continuous Household Sample Survey (PNADC),NCHSS-LIS
+Brazil,National Household Sample Survey (PNAD),NHSS-LIS
+Bulgaria,EU Statistics on Income and Living Conditions (EU-SILC) Bulgaria,SILC-LIS
+Canada,Canadian Income Survey (CIS),CIS-LIS
+Canada,Survey of Consumer Finances (SCF),SCF-LIS
+Canada,Survey of Labour and Income Dynamics (SLID),SLID-LIS
+Chile,National Socio-Economic Characterization Survey (CASEN),NSECS-LIS
+China,Chinese Household Income Project (CHIP) Survey,CHIP-LIS
+Colombia,Continuous Household Survey (ECH),CHS-LIS
+Colombia,Great Integrated Household Survey (GEIH-M05),GIHS-LIS
+Colombia,Great Integrated Household Survey (GEIH-M18),GIHS-LIS
+Czechia,Microcensus,MC-LIS
+Czechia,Statistics on Income and Living Conditions survey (EU-SILC),SILC-LIS
+Denmark,Income and other Administrative Registers,IAR-LIS
+Denmark,Law Model (based on administrative records),LM-LIS
+Dominican Republic,National Household Survey of Income and Expenditures (ENIGH),NHSIE-LIS
+Estonia,Estonian Social Survey (ESS) / Survey on Income and Living Conditions (SILC),ESS-SILC-LIS
+Estonia,Household Budget Survey,HBS-LIS
+Finland,Income Distribution Survey (IDS),IDS-LIS
+Finland,Income Distribution Survey (IDS) / Survey on Income and Living Conditions (SILC),IDS-SILC-LIS
+France,Tax Income Survey (ERF),TIS-LIS
+France,Tax and Social Incomes Survey (ERFS),TSIS-LIS
+France,Tax and Social Incomes Survey (ERFS) - backcasted series,TSIS-LIS
+Georgia,Household Income and Expenditure Survey (HIES),HIES-LIS
+Georgia,Integrated Household Survey (IHS),IHS-LIS
+Germany,German Socio-Economic Panel (GSOEP),GSOEP-LIS
+Germany,Income and Consumer Survey (EVS),ICS-LIS
+Greece,European Community Household Panel (ECHP),ECHP-LIS
+Greece,Survey on Income and Living Conditions (SILC),SILC-LIS
+Guatemala,National Survey of Living Conditions (ENCOVI),NSLC-LIS
+Hungary,Hungarian Household Panel,HHP-LIS
+Hungary,Tárki Household Monitor Survey,THMS-LIS
+Iceland,EU Statistics on Income and Living Conditions (EU-SILC) Iceland (plus national variables),SILC-LIS
+India,India Human Development Survey (IHDS),IHDS-LIS
+Ireland,Living in Ireland Survey / European Community Household Panel (ECHP),LIS-ECHP-LIS
+Ireland,Survey of Income Distribution Poverty and Usage of State Services,SIDPUSS-LIS
+Ireland,Survey on Income and Living Conditions (SILC),SILC-LIS
+Israel,Household Expenditure Survey,HES-LIS
+Italy,Survey of Household Income and Wealth (SHIW),SHIW-LIS
+Ivory Coast,Household Living Standards Survey (ENV),HLSS-LIS
+Japan,Japan Household Panel Survey (JHPS/KHPS),JHPS-KHPS-LIS
+Lithuania,Survey on Income and Living Conditions (SILC),SILC-LIS
+Luxembourg,Socio-economic Panel Living in Luxembourg (PSELL I),PSELL-LIS
+Luxembourg,Socio-economic Panel Living in Luxembourg (PSELL II) / European Community Household Panel (ECHP),PSELL-ECHP-LIS
+Luxembourg,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),SEP-SILC-LIS
+Mali,Modular and Permanent Household Survey (EMOP),MPHS-LIS
+Mexico,Household Income and Expenditure Survey (ENIGH),HIES-LIS
+Netherlands,Amenities and Services Utilization Survey (AVO),AVO-LIS
+Netherlands,Socio-Economic Panel Survey (SEP),SEP-LIS
+Netherlands,Survey on Income and Living Conditions (SILC),SILC-LIS
+Norway,Household Income Statistics,HIS-LIS
+Norway,Income Distribution Survey,IDS-LIS
+Palestine,Palestine Expenditure and Consumption Survey (PECS),PECS-LIS
+Panama,Continuous Household Survey (ECH),CHS-LIS
+Paraguay,Permanent Household Survey (EPH),CHS-LIS
+Paraguay,Permanent Household Continuous Survey (EPHC),CHS-LIS
+Peru,National Household Survey (ENAHO),NHS-LIS
+Philippines,Family Income and Expenditure Survey (FIES),FIES-LIS
+Poland,Household Budget Survey,HBS-LIS
+Romania,Integrated Household Survey (IHS),IHS-LIS
+Romania,Quality of Life Survey (ACAV) on which is based Survey on Income and Living Conditions (SILC),ACAV-SILC-LIS
+Russia,Russia Longitudinal Monitoring Survey (RLMS),RLMS-LIS
+Russia,Survey of the Population Income and participation in Social programs (PIS),SPIPSP-LIS
+Serbia,Household Budget Survey (HBS),HBS-LIS
+Slovakia,Microcensus,MC-LIS
+Slovakia,Survey on Income and Living Conditions (SILC),SILC-LIS
+Slovenia,Household Budget Survey (HBS),HBS-LIS
+South Africa,National Income Dynamics Study (NIDS),NIDS-LIS
+South Africa,Income and Expenditure Survey (IES),IES-LIS
+South Korea,Household Income and Expenditure Survey (HIES) and Farm Household Income and Expenditure Survey (FHES),HIES-FHES-LIS
+South Korea,The Survey of Household Finances and Living Conditions (SFLC),SHFLC-LIS
+Spain,European Community Household Panel (ECHP),ECHP-LIS
+Spain,Household Budget Continuous Survey (HBCS),HBCS-LIS
+Spain,Household Budget Survey (HBS),HBS-LIS
+Spain,Survey on Income and Living Conditions (SILC),SILC-LIS
+Sweden,Household Income Survey (HINK/HEK),HIS-LIS
+Sweden,Swedish Living Conditions Survey (ULF/SILC) / Income and Tax Register (IoT),SILC-ITR-LIS
+Switzerland,Income and Expenditure Survey (ERC/EVE),IES-LIS
+Switzerland,National Poverty Study,NPS-LIS
+Switzerland,Statistics on Income and Living Conditions (SILC),SILC-LIS
+Switzerland,Swiss Income and Wealth Survey,SIWS-LIS
+Taiwan,Family Income Distribution and Expenditure Survey,FIDES-LIS
+United Kingdom,Family Expenditure Survey (FES),FES-LIS
+United Kingdom,Family Resources Survey (FRS),FRS-LIS
+United States,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),CPS-ASEC-LIS
+United States,Current Population Survey (CPS) - March Supplement,CPS-LIS
+Uruguay,Continuous Household Survey (ECH),CHS-LIS
+Vietnam,Vietnam Household Living Standards Survey (VHLSS),VHLSS-LIS

@@ -1,0 +1,1065 @@
+id,country,wave,currency,survey,label,survey_name,year,hholds
+9,Australia,Wave I,AUD,AU81,LIS - Australia 1981,Income and Housing Survey,1981,14755
+18,Australia,Wave II,AUD,AU85,LIS - Australia 1985,Income Distribution Survey,1985,7563
+42,Australia,Wave III,AUD,AU89,LIS - Australia 1989,Survey of Income and Housing Costs and Amenities,1989,14450
+82,Australia,Wave IV,AUD,AU95,LIS - Australia 1995,Survey of Income and Housing (SIH),1995,6819
+148,Australia,Wave V,AUD,AU01,LIS - Australia 2001,Survey of Income and Housing (SIH),2001,6786
+149,Australia,Wave VI,AUD,AU03,LIS - Australia 2003,Survey of Income and Housing (SIH),2003,10210
+418,Australia,Wave VI,AUD,AU04,LIS - Australia 2004,Survey of Income and Housing (SIH) and Household Expenditure Survey (HES),2004,11361
+246,Australia,Wave VII,AUD,AU08,LIS - Australia 2008,Survey of Income and Housing (SIH),2008,9345
+247,Australia,Wave VIII,AUD,AU10,LIS - Australia 2010,Survey of Income and Housing (SIH) and Household Expenditure Survey (HES),2010,18071
+351,Australia,Wave IX,AUD,AU14,LIS - Australia 2014,Survey of Income and Housing (SIH),2014,14162
+582,Australia,Wave X,AUD,AU16,LIS - Australia 2016,Survey of Income and Housing (SIH) and Household Expenditure Survey (HES),2016,17768
+583,Australia,Wave XI,AUD,AU18,LIS - Australia 2018,Survey of Income and Housing (SIH),2018,14060
+1140,Australia,Wave XI,AUD,AU20,LIS - Australia 2020,Survey of Income and Housing (SIH),2020,15011
+116,Austria,Wave IV,EUR,AT94,LIS - Austria 1994,European Community Household Panel (ECHP),1994,3380
+92,Austria,Wave IV,EUR,AT95,LIS - Austria 1995,European Community Household Panel (ECHP),1995,3292
+872,Austria,Wave IV,EUR,AT96,LIS - Austria 1996,European Community Household Panel (ECHP),1996,3142
+119,Austria,Wave IV,EUR,AT97,LIS - Austria 1997,European Community Household Panel (ECHP),1997,2959
+873,Austria,Wave V,EUR,AT98,LIS - Austria 1998,European Community Household Panel (ECHP),1998,2814
+874,Austria,Wave V,EUR,AT99,LIS - Austria 1999,European Community Household Panel (ECHP),1999,2640
+139,Austria,Wave V,EUR,AT00,LIS - Austria 2000,European Community Household Panel (ECHP),2000,2531
+665,Austria,Wave VI,EUR,AT03,LIS - Austria 2003,Survey on Income and Living Conditions (SILC),2003,4521
+210,Austria,Wave VI,EUR,AT04,LIS - Austria 2004,Survey on Income and Living Conditions (SILC),2004,5148
+666,Austria,Wave VI,EUR,AT05,LIS - Austria 2005,Survey on Income and Living Conditions (SILC),2005,6028
+667,Austria,Wave VII,EUR,AT06,LIS - Austria 2006,Survey on Income and Living Conditions (SILC),2006,6806
+272,Austria,Wave VII,EUR,AT07,LIS - Austria 2007,Survey on Income and Living Conditions (SILC),2007,5707
+668,Austria,Wave VII,EUR,AT08,LIS - Austria 2008,Survey on Income and Living Conditions (SILC),2008,5876
+669,Austria,Wave VIII,EUR,AT09,LIS - Austria 2009,Survey on Income and Living Conditions (SILC),2009,6188
+273,Austria,Wave VIII,EUR,AT10,LIS - Austria 2010,Survey on Income and Living Conditions (SILC),2010,6187
+670,Austria,Wave VIII,EUR,AT11,LIS - Austria 2011,Survey on Income and Living Conditions (SILC),2011,6232
+671,Austria,Wave IX,EUR,AT12,LIS - Austria 2012,Survey on Income and Living Conditions (SILC),2012,5977
+358,Austria,Wave IX,EUR,AT13,LIS - Austria 2013,Survey on Income and Living Conditions (SILC),2013,5909
+672,Austria,Wave IX,EUR,AT14,LIS - Austria 2014,Survey on Income and Living Conditions (SILC),2014,6045
+673,Austria,Wave X,EUR,AT15,LIS - Austria 2015,Survey on Income and Living Conditions (SILC),2015,6000
+451,Austria,Wave X,EUR,AT16,LIS - Austria 2016,Survey on Income and Living Conditions (SILC),2016,6090
+674,Austria,Wave X,EUR,AT17,LIS - Austria 2017,Survey on Income and Living Conditions (SILC),2017,6103
+675,Austria,Wave XI,EUR,AT18,LIS - Austria 2018,Survey on Income and Living Conditions (SILC),2018,5983
+771,Austria,Wave XI,EUR,AT19,LIS - Austria 2019,Survey on Income and Living Conditions (SILC),2019,6021
+966,Austria,Wave XI,EUR,AT20,LIS - Austria 2020,Survey on Income and Living Conditions (SILC),2020,6018
+1056,Austria,Wave XII,EUR,AT21,LIS - Austria 2021,Survey on Income and Living Conditions (SILC),2021,5938
+1208,Austria,Wave XII,EUR,AT22,LIS - Austria 2022,Survey on Income and Living Conditions (SILC),2022,6122
+1268,Austria,Wave XII,EUR,AT23,LIS - Austria 2023,Survey on Income and Living Conditions (SILC),2023,6193
+40,Belgium,Wave II,EUR,BE85,LIS - Belgium 1985,Socio-Economic Panel (SEP),1985,6471
+39,Belgium,Wave III,EUR,BE88,LIS - Belgium 1988,Socio-Economic Panel (SEP),1988,3779
+53,Belgium,Wave III,EUR,BE92,LIS - Belgium 1992,Socio-Economic Panel (SEP),1992,3821
+146,Belgium,Wave IV,EUR,BE95,LIS - Belgium 1995,Panel Study on Belgian Households (PSBH) / European Community Household Panel (ECHP),1995,2986
+89,Belgium,Wave IV,EUR,BE97,LIS - Belgium 1997,Socio-Economic Panel (SEP),1997,4632
+140,Belgium,Wave V,EUR,BE00,LIS - Belgium 2000,Panel Study on Belgian Households (PSBH) / European Community Household Panel (ECHP),2000,2697
+585,Belgium,Wave VI,EUR,BE03,LIS - Belgium 2003,Survey on Income and Living Conditions (SILC),2003,5275
+474,Belgium,Wave VI,EUR,BE04,LIS - Belgium 2004,Survey on Income and Living Conditions (SILC),2004,5137
+586,Belgium,Wave VI,EUR,BE05,LIS - Belgium 2005,Survey on Income and Living Conditions (SILC),2005,5860
+587,Belgium,Wave VII,EUR,BE06,LIS - Belgium 2006,Survey on Income and Living Conditions (SILC),2006,6348
+475,Belgium,Wave VII,EUR,BE07,LIS - Belgium 2007,Survey on Income and Living Conditions (SILC),2007,6300
+588,Belgium,Wave VII,EUR,BE08,LIS - Belgium 2008,Survey on Income and Living Conditions (SILC),2008,6135
+589,Belgium,Wave VIII,EUR,BE09,LIS - Belgium 2009,Survey on Income and Living Conditions (SILC),2009,6132
+476,Belgium,Wave VIII,EUR,BE10,LIS - Belgium 2010,Survey on Income and Living Conditions (SILC),2010,5910
+590,Belgium,Wave VIII,EUR,BE11,LIS - Belgium 2011,Survey on Income and Living Conditions (SILC),2011,5817
+591,Belgium,Wave IX,EUR,BE12,LIS - Belgium 2012,Survey on Income and Living Conditions (SILC),2012,6159
+477,Belgium,Wave IX,EUR,BE13,LIS - Belgium 2013,Survey on Income and Living Conditions (SILC),2013,6021
+592,Belgium,Wave IX,EUR,BE14,LIS - Belgium 2014,Survey on Income and Living Conditions (SILC),2014,6006
+593,Belgium,Wave X,EUR,BE15,LIS - Belgium 2015,Survey on Income and Living Conditions (SILC),2015,5905
+478,Belgium,Wave X,EUR,BE16,LIS - Belgium 2016,Survey on Income and Living Conditions (SILC),2016,6053
+594,Belgium,Wave X,EUR,BE17,LIS - Belgium 2017,Survey on Income and Living Conditions (SILC),2017,5946
+982,Belgium,Wave XI,EUR,BE18,LIS - Belgium 2018,Survey on Income and Living Conditions (SILC),2018,6787
+983,Belgium,Wave XI,EUR,BE19,LIS - Belgium 2019,Survey on Income and Living Conditions (SILC),2019,7088
+984,Belgium,Wave XI,EUR,BE20,LIS - Belgium 2020,Survey on Income and Living Conditions (SILC),2020,7538
+985,Belgium,Wave XII,EUR,BE21,LIS - Belgium 2021,Survey on Income and Living Conditions (SILC),2021,6727
+1319,Belgium,Wave XII,EUR,BE22,LIS - Belgium 2022,Survey on Income and Living Conditions (SILC),2022,6428
+1320,Belgium,Wave XII,EUR,BE23,LIS - Belgium 2023,Survey on Income and Living Conditions (SILC),2023,6532
+1321,Belgium,Wave XIII,EUR,BE24,LIS - Belgium 2024,Survey on Income and Living Conditions (SILC),2024,6406
+1152,Brazil,Wave I,BRL,BR81,LIS - Brazil 1981,National Household Sample Survey (PNAD),1981,103961
+1153,Brazil,Wave I,BRL,BR82,LIS - Brazil 1982,National Household Sample Survey (PNAD),1982,112009
+1154,Brazil,Wave II,BRL,BR83,LIS - Brazil 1983,National Household Sample Survey (PNAD),1983,114186
+1155,Brazil,Wave II,BRL,BR84,LIS - Brazil 1984,National Household Sample Survey (PNAD),1984,116409
+1156,Brazil,Wave II,BRL,BR85,LIS - Brazil 1985,National Household Sample Survey (PNAD),1985,119651
+1157,Brazil,Wave II,BRL,BR86,LIS - Brazil 1986,National Household Sample Survey (PNAD),1986,65446
+1158,Brazil,Wave II,BRL,BR87,LIS - Brazil 1987,National Household Sample Survey (PNAD),1987,68739
+1159,Brazil,Wave III,BRL,BR88,LIS - Brazil 1988,National Household Sample Survey (PNAD),1988,69066
+1160,Brazil,Wave III,BRL,BR89,LIS - Brazil 1989,National Household Sample Survey (PNAD),1989,70834
+1161,Brazil,Wave III,BRL,BR90,LIS - Brazil 1990,National Household Sample Survey (PNAD),1990,73200
+1162,Brazil,Wave III,BRL,BR92,LIS - Brazil 1992,National Household Sample Survey (PNAD),1992,78321
+1163,Brazil,Wave IV,BRL,BR93,LIS - Brazil 1993,National Household Sample Survey (PNAD),1993,80167
+1164,Brazil,Wave IV,BRL,BR95,LIS - Brazil 1995,National Household Sample Survey (PNAD),1995,85270
+1165,Brazil,Wave IV,BRL,BR96,LIS - Brazil 1996,National Household Sample Survey (PNAD),1996,84947
+1166,Brazil,Wave IV,BRL,BR97,LIS - Brazil 1997,National Household Sample Survey (PNAD),1997,89939
+1167,Brazil,Wave V,BRL,BR98,LIS - Brazil 1998,National Household Sample Survey (PNAD),1998,90913
+1168,Brazil,Wave V,BRL,BR99,LIS - Brazil 1999,National Household Sample Survey (PNAD),1999,93959
+1063,Brazil,Wave V,BRL,BR01,LIS - Brazil 2001,National Household Sample Survey (PNAD),2001,103483
+1064,Brazil,Wave V,BRL,BR02,LIS - Brazil 2002,National Household Sample Survey (PNAD),2002,105984
+1065,Brazil,Wave VI,BRL,BR03,LIS - Brazil 2003,National Household Sample Survey (PNAD),2003,107846
+1066,Brazil,Wave VI,BRL,BR04,LIS - Brazil 2004,National Household Sample Survey (PNAD),2004,112716
+1067,Brazil,Wave VI,BRL,BR05,LIS - Brazil 2005,National Household Sample Survey (PNAD),2005,116452
+204,Brazil,Wave VII,BRL,BR06,LIS - Brazil 2006,National Household Sample Survey (PNAD),2006,118590
+1068,Brazil,Wave VII,BRL,BR07,LIS - Brazil 2007,National Household Sample Survey (PNAD),2007,117858
+1069,Brazil,Wave VII,BRL,BR08,LIS - Brazil 2008,National Household Sample Survey (PNAD),2008,118138
+283,Brazil,Wave VIII,BRL,BR09,LIS - Brazil 2009,National Household Sample Survey (PNAD),2009,121163
+284,Brazil,Wave VIII,BRL,BR11,LIS - Brazil 2011,National Household Sample Survey (PNAD),2011,111986
+1071,Brazil,Wave IX,BRL,BR12,LIS - Brazil 2012,National Household Sample Survey (PNAD),2012,114906
+318,Brazil,Wave IX,BRL,BR13,LIS - Brazil 2013,National Household Sample Survey (PNAD),2013,116543
+1072,Brazil,Wave IX,BRL,BR14,LIS - Brazil 2014,National Household Sample Survey (PNAD),2014,119001
+1073,Brazil,Wave X,BRL,BR15,LIS - Brazil 2015,National Household Sample Survey (PNAD),2015,117939
+452,Brazil,Wave X,BRL,BR16,LIS - Brazil 2016,National Continuous Household Sample Survey (PNADC),2016,148199
+1020,Brazil,Wave X,BRL,BR17,LIS - Brazil 2017,National Continuous Household Sample Survey (PNADC),2017,148647
+1021,Brazil,Wave XI,BRL,BR18,LIS - Brazil 2018,National Continuous Household Sample Survey (PNADC),2018,148179
+1022,Brazil,Wave XI,BRL,BR19,LIS - Brazil 2019,National Continuous Household Sample Survey (PNADC),2019,147861
+1017,Brazil,Wave XI,BRL,BR20,LIS - Brazil 2020,National Continuous Household Sample Survey (PNADC),2020,122793
+1018,Brazil,Wave XII,BRL,BR21,LIS - Brazil 2021,National Continuous Household Sample Survey (PNADC),2021,116923
+1019,Brazil,Wave XII,BRL,BR22,LIS - Brazil 2022,National Continuous Household Sample Survey (PNADC),2022,135510
+1212,Bulgaria,Wave VII,BGN,BG07,LIS - Bulgaria 2007,EU Statistics on Income and Living Conditions (EU-SILC) Bulgaria,2007,4344
+1213,Bulgaria,Wave VII,BGN,BG08,LIS - Bulgaria 2008,EU Statistics on Income and Living Conditions (EU-SILC) Bulgaria,2008,5608
+1214,Bulgaria,Wave VIII,BGN,BG09,LIS - Bulgaria 2009,EU Statistics on Income and Living Conditions (EU-SILC) Bulgaria,2009,6171
+1215,Bulgaria,Wave VIII,BGN,BG10,LIS - Bulgaria 2010,EU Statistics on Income and Living Conditions (EU-SILC) Bulgaria,2010,6554
+1216,Bulgaria,Wave VIII,BGN,BG11,LIS - Bulgaria 2011,EU Statistics on Income and Living Conditions (EU-SILC) Bulgaria,2011,5706
+1217,Bulgaria,Wave IX,BGN,BG12,LIS - Bulgaria 2012,EU Statistics on Income and Living Conditions (EU-SILC) Bulgaria,2012,4971
+1218,Bulgaria,Wave IX,BGN,BG13,LIS - Bulgaria 2013,EU Statistics on Income and Living Conditions (EU-SILC) Bulgaria,2013,4963
+1219,Bulgaria,Wave IX,BGN,BG14,LIS - Bulgaria 2014,EU Statistics on Income and Living Conditions (EU-SILC) Bulgaria,2014,4965
+1220,Bulgaria,Wave X,BGN,BG15,LIS - Bulgaria 2015,EU Statistics on Income and Living Conditions (EU-SILC) Bulgaria,2015,7286
+1221,Bulgaria,Wave X,BGN,BG16,LIS - Bulgaria 2016,EU Statistics on Income and Living Conditions (EU-SILC) Bulgaria,2016,7350
+1222,Bulgaria,Wave X,BGN,BG17,LIS - Bulgaria 2017,EU Statistics on Income and Living Conditions (EU-SILC) Bulgaria,2017,7233
+1223,Bulgaria,Wave XI,BGN,BG18,LIS - Bulgaria 2018,EU Statistics on Income and Living Conditions (EU-SILC) Bulgaria,2018,7330
+1224,Bulgaria,Wave XI,BGN,BG19,LIS - Bulgaria 2019,EU Statistics on Income and Living Conditions (EU-SILC) Bulgaria,2019,7301
+1225,Bulgaria,Wave XI,BGN,BG20,LIS - Bulgaria 2020,EU Statistics on Income and Living Conditions (EU-SILC) Bulgaria,2020,7539
+1226,Bulgaria,Wave XII,BGN,BG21,LIS - Bulgaria 2021,EU Statistics on Income and Living Conditions (EU-SILC) Bulgaria,2021,7674
+1227,Bulgaria,Wave XII,BGN,BG22,LIS - Bulgaria 2022,EU Statistics on Income and Living Conditions (EU-SILC) Bulgaria,2022,8007
+26,Canada,Historical Wave,CAD,CA71,LIS - Canada 1971,Survey of Consumer Finances (SCF),1971,25927
+908,Canada,Historical Wave,CAD,CA73,LIS - Canada 1973,Survey of Consumer Finances (SCF),1973,28226
+27,Canada,Historical Wave,CAD,CA75,LIS - Canada 1975,Survey of Consumer Finances (SCF),1975,28613
+909,Canada,Historical Wave,CAD,CA77,LIS - Canada 1977,Survey of Consumer Finances (SCF),1977,39782
+910,Canada,Wave I,CAD,CA79,LIS - Canada 1979,Survey of Consumer Finances (SCF),1979,39906
+5,Canada,Wave I,CAD,CA81,LIS - Canada 1981,Survey of Consumer Finances (SCF),1981,40308
+911,Canada,Wave I,CAD,CA82,LIS - Canada 1982,Survey of Consumer Finances (SCF),1982,40134
+912,Canada,Wave II,CAD,CA84,LIS - Canada 1984,Survey of Consumer Finances (SCF),1984,38597
+913,Canada,Wave II,CAD,CA85,LIS - Canada 1985,Survey of Consumer Finances (SCF),1985,38460
+914,Canada,Wave II,CAD,CA86,LIS - Canada 1986,Survey of Consumer Finances (SCF),1986,30841
+19,Canada,Wave II,CAD,CA87,LIS - Canada 1987,Survey of Consumer Finances (SCF),1987,33070
+915,Canada,Wave III,CAD,CA88,LIS - Canada 1988,Survey of Consumer Finances (SCF),1988,30465
+916,Canada,Wave III,CAD,CA89,LIS - Canada 1989,Survey of Consumer Finances (SCF),1989,38882
+917,Canada,Wave III,CAD,CA90,LIS - Canada 1990,Survey of Consumer Finances (SCF),1990,43016
+50,Canada,Wave III,CAD,CA91,LIS - Canada 1991,Survey of Consumer Finances (SCF),1991,40087
+918,Canada,Wave III,CAD,CA92,LIS - Canada 1992,Survey of Consumer Finances (SCF),1992,37605
+919,Canada,Wave IV,CAD,CA93,LIS - Canada 1993,Survey of Consumer Finances (SCF),1993,36997
+75,Canada,Wave IV,CAD,CA94,LIS - Canada 1994,Survey of Consumer Finances (SCF),1994,37475
+920,Canada,Wave IV,CAD,CA95,LIS - Canada 1995,Survey of Consumer Finances (SCF),1995,32700
+749,Canada,Wave IV,CAD,CA96,LIS - Canada 1996,Survey of Labour and Income Dynamics (SLID),1996,30501
+93,Canada,Wave IV,CAD,CA97,LIS - Canada 1997,Survey of Labour and Income Dynamics (SLID),1997,30764
+103,Canada,Wave V,CAD,CA98,LIS - Canada 1998,Survey of Labour and Income Dynamics (SLID),1998,31218
+750,Canada,Wave V,CAD,CA99,LIS - Canada 1999,Survey of Labour and Income Dynamics (SLID),1999,29266
+134,Canada,Wave V,CAD,CA00,LIS - Canada 2000,Survey of Labour and Income Dynamics (SLID),2000,28970
+751,Canada,Wave V,CAD,CA01,LIS - Canada 2001,Survey of Labour and Income Dynamics (SLID),2001,29578
+752,Canada,Wave V,CAD,CA02,LIS - Canada 2002,Survey of Labour and Income Dynamics (SLID),2002,28196
+753,Canada,Wave VI,CAD,CA03,LIS - Canada 2003,Survey of Labour and Income Dynamics (SLID),2003,28589
+196,Canada,Wave VI,CAD,CA04,LIS - Canada 2004,Survey of Labour and Income Dynamics (SLID),2004,27820
+754,Canada,Wave VI,CAD,CA05,LIS - Canada 2005,Survey of Labour and Income Dynamics (SLID),2005,27079
+755,Canada,Wave VII,CAD,CA06,LIS - Canada 2006,Survey of Labour and Income Dynamics (SLID),2006,27381
+230,Canada,Wave VII,CAD,CA07,LIS - Canada 2007,Survey of Labour and Income Dynamics (SLID),2007,26745
+756,Canada,Wave VII,CAD,CA08,LIS - Canada 2008,Survey of Labour and Income Dynamics (SLID),2008,25135
+757,Canada,Wave VIII,CAD,CA09,LIS - Canada 2009,Survey of Labour and Income Dynamics (SLID),2009,25690
+274,Canada,Wave VIII,CAD,CA10,LIS - Canada 2010,Survey of Labour and Income Dynamics (SLID),2010,25019
+758,Canada,Wave VIII,CAD,CA11,LIS - Canada 2011,Survey of Labour and Income Dynamics (SLID),2011,24231
+483,Canada,Wave IX,CAD,CA12,LIS - Canada 2012,Canadian Income Survey (CIS),2012,24311
+369,Canada,Wave IX,CAD,CA13,LIS - Canada 2013,Canadian Income Survey (CIS),2013,23014
+482,Canada,Wave IX,CAD,CA14,LIS - Canada 2014,Canadian Income Survey (CIS),2014,23437
+481,Canada,Wave X,CAD,CA15,LIS - Canada 2015,Canadian Income Survey (CIS),2015,25825
+479,Canada,Wave X,CAD,CA16,LIS - Canada 2016,Canadian Income Survey (CIS),2016,26675
+484,Canada,Wave X,CAD,CA17,LIS - Canada 2017,Canadian Income Survey (CIS),2017,39769
+830,Canada,Wave XI,CAD,CA18,LIS - Canada 2018,Canadian Income Survey (CIS),2018,40857
+960,Canada,Wave XI,CAD,CA19,LIS - Canada 2019,Canadian Income Survey (CIS),2019,31658
+1146,Canada,Wave XI,CAD,CA20,LIS - Canada 2020,Canadian Income Survey (CIS),2020,53882
+1207,Canada,Wave XII,CAD,CA21,LIS - Canada 2021,Canadian Income Survey (CIS),2021,39243
+1266,Canada,Wave XII,CAD,CA22,LIS - Canada 2022,Canadian Income Survey (CIS),2022,41978
+381,Chile,Wave III,CLP,CL90,LIS - Chile 1990,National Socio-Economic Characterization Survey (CASEN),1990,25793
+382,Chile,Wave III,CLP,CL92,LIS - Chile 1992,National Socio-Economic Characterization Survey (CASEN),1992,35948
+383,Chile,Wave IV,CLP,CL94,LIS - Chile 1994,National Socio-Economic Characterization Survey (CASEN),1994,45379
+384,Chile,Wave IV,CLP,CL96,LIS - Chile 1996,National Socio-Economic Characterization Survey (CASEN),1996,33636
+385,Chile,Wave V,CLP,CL98,LIS - Chile 1998,National Socio-Economic Characterization Survey (CASEN),1998,48107
+386,Chile,Wave V,CLP,CL00,LIS - Chile 2000,National Socio-Economic Characterization Survey (CASEN),2000,65036
+387,Chile,Wave VI,CLP,CL03,LIS - Chile 2003,National Socio-Economic Characterization Survey (CASEN),2003,68153
+365,Chile,Wave VII,CLP,CL06,LIS - Chile 2006,National Socio-Economic Characterization Survey (CASEN),2006,73720
+366,Chile,Wave VIII,CLP,CL09,LIS - Chile 2009,National Socio-Economic Characterization Survey (CASEN),2009,71460
+367,Chile,Wave VIII,CLP,CL11,LIS - Chile 2011,National Socio-Economic Characterization Survey (CASEN),2011,59084
+368,Chile,Wave IX,CLP,CL13,LIS - Chile 2013,National Socio-Economic Characterization Survey (CASEN),2013,66725
+390,Chile,Wave X,CLP,CL15,LIS - Chile 2015,National Socio-Economic Characterization Survey (CASEN),2015,83887
+469,Chile,Wave X,CLP,CL17,LIS - Chile 2017,National Socio-Economic Characterization Survey (CASEN),2017,70948
+226,China,Wave V,CNY,CN02,LIS - China 2002,Chinese Household Income Project (CHIP) Survey,2002,17124
+394,China,Wave IX,CNY,CN13,LIS - China 2013,Chinese Household Income Project (CHIP) Survey,2013,17890
+878,China,Wave XI,CNY,CN18,LIS - China 2018,Chinese Household Income Project (CHIP) Survey,2018,20745
+742,Colombia,Wave V,COP,CO01,LIS - Colombia 2001,Continuous Household Survey (ECH),2001,64492
+743,Colombia,Wave V,COP,CO02,LIS - Colombia 2002,Continuous Household Survey (ECH),2002,129164
+744,Colombia,Wave VI,COP,CO03,LIS - Colombia 2003,Continuous Household Survey (ECH),2003,132481
+202,Colombia,Wave VI,COP,CO04,LIS - Colombia 2004,Continuous Household Survey (ECH),2004,150225
+745,Colombia,Wave VI,COP,CO05,LIS - Colombia 2005,Continuous Household Survey (ECH),2005,151402
+746,Colombia,Wave VII,COP,CO06,LIS - Colombia 2006,Continuous Household Survey (ECH),2006,77557
+243,Colombia,Wave VII,COP,CO07,LIS - Colombia 2007,Great Integrated Household Survey (GEIH-M05),2007,219978
+732,Colombia,Wave VII,COP,CO08,LIS - Colombia 2008,Great Integrated Household Survey (GEIH-M05),2008,221988
+733,Colombia,Wave VIII,COP,CO09,LIS - Colombia 2009,Great Integrated Household Survey (GEIH-M05),2009,221181
+244,Colombia,Wave VIII,COP,CO10,LIS - Colombia 2010,Great Integrated Household Survey (GEIH-M05),2010,226303
+734,Colombia,Wave VIII,COP,CO11,LIS - Colombia 2011,Great Integrated Household Survey (GEIH-M05),2011,230269
+735,Colombia,Wave IX,COP,CO12,LIS - Colombia 2012,Great Integrated Household Survey (GEIH-M05),2012,228662
+325,Colombia,Wave IX,COP,CO13,LIS - Colombia 2013,Great Integrated Household Survey (GEIH-M05),2013,228944
+736,Colombia,Wave IX,COP,CO14,LIS - Colombia 2014,Great Integrated Household Survey (GEIH-M05),2014,228932
+737,Colombia,Wave X,COP,CO15,LIS - Colombia 2015,Great Integrated Household Survey (GEIH-M05),2015,232219
+392,Colombia,Wave X,COP,CO16,LIS - Colombia 2016,Great Integrated Household Survey (GEIH-M05),2016,231178
+738,Colombia,Wave X,COP,CO17,LIS - Colombia 2017,Great Integrated Household Survey (GEIH-M05),2017,230909
+739,Colombia,Wave XI,COP,CO18,LIS - Colombia 2018,Great Integrated Household Survey (GEIH-M05),2018,231128
+740,Colombia,Wave XI,COP,CO19,LIS - Colombia 2019,Great Integrated Household Survey (GEIH-M05),2019,231831
+741,Colombia,Wave XI,COP,CO20,LIS - Colombia 2020,Great Integrated Household Survey (GEIH-M05),2020,134399
+1024,Colombia,Wave XII,COP,CO21,LIS - Colombia 2021,Great Integrated Household Survey (GEIH-M05),2021,225853
+1025,Colombia,Wave XII,COP,CO22,LIS - Colombia 2022,Great Integrated Household Survey (GEIH-M18),2022,304458
+1134,Colombia,Wave XII,COP,CO23,LIS - Colombia 2023,Great Integrated Household Survey (GEIH-M18),2023,293511
+56,Czechia,Wave III,CZK,CZ92,LIS - Czechia 1992,Microcensus,1992,16234
+94,Czechia,Wave IV,CZK,CZ96,LIS - Czechia 1996,Microcensus,1996,28148
+290,Czechia,Wave V,CZK,CZ02,LIS - Czechia 2002,Microcensus,2002,7973
+214,Czechia,Wave VI,CZK,CZ04,LIS - Czechia 2004,Statistics on Income and Living Conditions survey (EU-SILC),2004,4351
+1249,Czechia,Wave VI,CZK,CZ05,LIS - Czechia 2005,Statistics on Income and Living Conditions survey (EU-SILC),2005,7483
+1250,Czechia,Wave VII,CZK,CZ06,LIS - Czechia 2006,Statistics on Income and Living Conditions survey (EU-SILC),2006,9675
+288,Czechia,Wave VII,CZK,CZ07,LIS - Czechia 2007,Statistics on Income and Living Conditions survey (EU-SILC),2007,11294
+1251,Czechia,Wave VII,CZK,CZ08,LIS - Czechia 2008,Statistics on Income and Living Conditions survey (EU-SILC),2008,9911
+1252,Czechia,Wave VIII,CZK,CZ09,LIS - Czechia 2009,Statistics on Income and Living Conditions survey (EU-SILC),2009,9098
+289,Czechia,Wave VIII,CZK,CZ10,LIS - Czechia 2010,Statistics on Income and Living Conditions survey (EU-SILC),2010,8866
+1253,Czechia,Wave VIII,CZK,CZ11,LIS - Czechia 2011,Statistics on Income and Living Conditions survey (EU-SILC),2011,8773
+1254,Czechia,Wave IX,CZK,CZ12,LIS - Czechia 2012,Statistics on Income and Living Conditions survey (EU-SILC),2012,8275
+363,Czechia,Wave IX,CZK,CZ13,LIS - Czechia 2013,Statistics on Income and Living Conditions survey (EU-SILC),2013,8053
+1255,Czechia,Wave IX,CZK,CZ14,LIS - Czechia 2014,Statistics on Income and Living Conditions survey (EU-SILC),2014,7914
+1256,Czechia,Wave X,CZK,CZ15,LIS - Czechia 2015,Statistics on Income and Living Conditions survey (EU-SILC),2015,8507
+471,Czechia,Wave X,CZK,CZ16,LIS - Czechia 2016,Statistics on Income and Living Conditions survey (EU-SILC),2016,8701
+1257,Czechia,Wave X,CZK,CZ17,LIS - Czechia 2017,Statistics on Income and Living Conditions survey (EU-SILC),2017,8634
+1258,Czechia,Wave XI,CZK,CZ18,LIS - Czechia 2018,Statistics on Income and Living Conditions survey (EU-SILC),2018,8707
+1259,Czechia,Wave XI,CZK,CZ19,LIS - Czechia 2019,Statistics on Income and Living Conditions survey (EU-SILC),2019,8618
+1260,Czechia,Wave XI,CZK,CZ20,LIS - Czechia 2020,Statistics on Income and Living Conditions survey (EU-SILC),2020,8677
+1261,Czechia,Wave XII,CZK,CZ21,LIS - Czechia 2021,Statistics on Income and Living Conditions survey (EU-SILC),2021,8605
+1262,Czechia,Wave XII,CZK,CZ22,LIS - Czechia 2022,Statistics on Income and Living Conditions survey (EU-SILC),2022,8520
+1263,Czechia,Wave XII,CZK,CZ23,LIS - Czechia 2023,Statistics on Income and Living Conditions survey (EU-SILC),2023,8502
+61,Denmark,Wave II,DKK,DK87,LIS - Denmark 1987,Law Model (based on administrative records),1987,12462
+62,Denmark,Wave III,DKK,DK92,LIS - Denmark 1992,Law Model (based on administrative records),1992,12895
+91,Denmark,Wave IV,DKK,DK95,LIS - Denmark 1995,Law Model (based on administrative records),1995,80071
+170,Denmark,Wave V,DKK,DK00,LIS - Denmark 2000,Law Model (based on administrative records),2000,82062
+171,Denmark,Wave VI,DKK,DK04,LIS - Denmark 2004,Law Model (based on administrative records),2004,83409
+277,Denmark,Wave VII,DKK,DK07,LIS - Denmark 2007,Law Model (based on administrative records),2007,84669
+278,Denmark,Wave VIII,DKK,DK10,LIS - Denmark 2010,Law Model (based on administrative records),2010,85645
+350,Denmark,Wave IX,DKK,DK13,LIS - Denmark 2013,Law Model (based on administrative records),2013,87517
+1114,Denmark,Wave X,DKK,DK15,LIS - Denmark 2015,Income and other Administrative Registers,2015,284912
+457,Denmark,Wave X,DKK,DK16,LIS - Denmark 2016,Income and other Administrative Registers,2016,287167
+1113,Denmark,Wave X,DKK,DK17,LIS - Denmark 2017,Income and other Administrative Registers,2017,289486
+1112,Denmark,Wave XI,DKK,DK18,LIS - Denmark 2018,Income and other Administrative Registers,2018,291552
+1111,Denmark,Wave XI,DKK,DK19,LIS - Denmark 2019,Income and other Administrative Registers,2019,293170
+1110,Denmark,Wave XI,DKK,DK20,LIS - Denmark 2020,Income and other Administrative Registers,2020,295332
+1109,Denmark,Wave XII,DKK,DK21,LIS - Denmark 2021,Income and other Administrative Registers,2021,298266
+1107,Denmark,Wave XII,DKK,DK22,LIS - Denmark 2022,Income and other Administrative Registers,2022,301449
+296,Dominican Republic,Wave VII,DOP,DO07,LIS - Dominican Republic 2007,National Household Survey of Income and Expenditures (ENIGH),2007,8363
+111,Estonia,Wave V,EUR,EE00,LIS - Estonia 2000,Household Budget Survey,2000,6068
+213,Estonia,Wave VI,EUR,EE04,LIS - Estonia 2004,Estonian Social Survey (ESS) / Survey on Income and Living Conditions (SILC),2004,4169
+270,Estonia,Wave VII,EUR,EE07,LIS - Estonia 2007,Estonian Social Survey (ESS) / Survey on Income and Living Conditions (SILC),2007,4744
+271,Estonia,Wave VIII,EUR,EE10,LIS - Estonia 2010,Estonian Social Survey (ESS) / Survey on Income and Living Conditions (SILC),2010,4993
+359,Estonia,Wave IX,EUR,EE13,LIS - Estonia 2013,Estonian Social Survey (ESS) / Survey on Income and Living Conditions (SILC),2013,5871
+584,Estonia,Wave X,EUR,EE16,LIS - Estonia 2016,Estonian Social Survey (ESS) / Survey on Income and Living Conditions (SILC),2016,6155
+49,Finland,Wave II,EUR,FI87,LIS - Finland 1987,Income Distribution Survey (IDS),1987,11863
+44,Finland,Wave III,EUR,FI91,LIS - Finland 1991,Income Distribution Survey (IDS),1991,11749
+84,Finland,Wave IV,EUR,FI95,LIS - Finland 1995,Income Distribution Survey (IDS),1995,9262
+108,Finland,Wave V,EUR,FI00,LIS - Finland 2000,Income Distribution Survey (IDS),2000,10423
+187,Finland,Wave VI,EUR,FI04,LIS - Finland 2004,Income Distribution Survey (IDS) / Survey on Income and Living Conditions (SILC),2004,11229
+254,Finland,Wave VII,EUR,FI07,LIS - Finland 2007,Income Distribution Survey (IDS) / Survey on Income and Living Conditions (SILC),2007,10472
+255,Finland,Wave VIII,EUR,FI10,LIS - Finland 2010,Income Distribution Survey (IDS) / Survey on Income and Living Conditions (SILC),2010,9351
+336,Finland,Wave IX,EUR,FI13,LIS - Finland 2013,Income Distribution Survey (IDS) / Survey on Income and Living Conditions (SILC),2013,11030
+450,Finland,Wave X,EUR,FI16,LIS - Finland 2016,Income Distribution Survey (IDS) / Survey on Income and Living Conditions (SILC),2016,10210
+772,France,Historical Wave,EUR,FR70,LIS - France 1970,Tax Income Survey (ERF),1970,37798
+773,France,Historical Wave,EUR,FR75,LIS - France 1975,Tax Income Survey (ERF),1975,34638
+774,France,Wave I,EUR,FR79,LIS - France 1979,Tax Income Survey (ERF),1979,33134
+71,France,Wave II,EUR,FR84,LIS - France 1984,Tax Income Survey (ERF),1984,38081
+775,France,Wave III,EUR,FR90,LIS - France 1990,Tax Income Survey (ERF),1990,27627
+776,France,Wave IV,EUR,FR96,LIS - France 1996,Tax and Social Incomes Survey (ERFS) - backcasted series,1996,22592
+777,France,Wave IV,EUR,FR97,LIS - France 1997,Tax and Social Incomes Survey (ERFS) - backcasted series,1997,45313
+778,France,Wave V,EUR,FR98,LIS - France 1998,Tax and Social Incomes Survey (ERFS) - backcasted series,1998,68707
+779,France,Wave V,EUR,FR99,LIS - France 1999,Tax and Social Incomes Survey (ERFS) - backcasted series,1999,69126
+169,France,Wave V,EUR,FR00,LIS - France 2000,Tax and Social Incomes Survey (ERFS) - backcasted series,2000,68883
+780,France,Wave V,EUR,FR01,LIS - France 2001,Tax and Social Incomes Survey (ERFS) - backcasted series,2001,68040
+781,France,Wave V,EUR,FR02,LIS - France 2002,Tax and Social Incomes Survey (ERFS) - backcasted series,2002,33685
+782,France,Wave VI,EUR,FR03,LIS - France 2003,Tax and Social Incomes Survey (ERFS) - backcasted series,2003,35251
+783,France,Wave VI,EUR,FR04,LIS - France 2004,Tax and Social Incomes Survey (ERFS) - backcasted series,2004,35911
+220,France,Wave VI,EUR,FR05,LIS - France 2005,Tax and Social Incomes Survey (ERFS),2005,35419
+784,France,Wave VII,EUR,FR06,LIS - France 2006,Tax and Social Incomes Survey (ERFS),2006,35977
+785,France,Wave VII,EUR,FR07,LIS - France 2007,Tax and Social Incomes Survey (ERFS),2007,37069
+786,France,Wave VII,EUR,FR08,LIS - France 2008,Tax and Social Incomes Survey (ERFS),2008,36907
+787,France,Wave VIII,EUR,FR09,LIS - France 2009,Tax and Social Incomes Survey (ERFS),2009,49016
+295,France,Wave VIII,EUR,FR10,LIS - France 2010,Tax and Social Incomes Survey (ERFS),2010,54639
+788,France,Wave VIII,EUR,FR11,LIS - France 2011,Tax and Social Incomes Survey (ERFS),2011,56486
+789,France,Wave IX,EUR,FR12,LIS - France 2012,Tax and Social Incomes Survey (ERFS),2012,56162
+790,France,Wave IX,EUR,FR13,LIS - France 2013,Tax and Social Incomes Survey (ERFS),2013,50454
+791,France,Wave IX,EUR,FR14,LIS - France 2014,Tax and Social Incomes Survey (ERFS),2014,50096
+792,France,Wave X,EUR,FR15,LIS - France 2015,Tax and Social Incomes Survey (ERFS),2015,51144
+793,France,Wave X,EUR,FR16,LIS - France 2016,Tax and Social Incomes Survey (ERFS),2016,52174
+794,France,Wave X,EUR,FR17,LIS - France 2017,Tax and Social Incomes Survey (ERFS),2017,51951
+795,France,Wave XI,EUR,FR18,LIS - France 2018,Tax and Social Incomes Survey (ERFS),2018,50802
+1135,France,Wave XI,EUR,FR19,LIS - France 2019,Tax and Social Incomes Survey (ERFS),2019,50027
+1136,France,Wave XI,EUR,FR20,LIS - France 2020,Tax and Social Incomes Survey (ERFS),2020,39667
+1241,France,Wave XII,EUR,FR21,LIS - France 2021,Tax and Social Incomes Survey (ERFS),2021,43995
+1242,France,Wave XII,EUR,FR22,LIS - France 2022,Tax and Social Incomes Survey (ERFS),2022,43684
+724,Georgia,Wave VIII,GEL,GE09,LIS - Georgia 2009,Integrated Household Survey (IHS),2009,4166
+312,Georgia,Wave VIII,GEL,GE10,LIS - Georgia 2010,Integrated Household Survey (IHS),2010,5487
+725,Georgia,Wave VIII,GEL,GE11,LIS - Georgia 2011,Integrated Household Survey (IHS),2011,2760
+726,Georgia,Wave IX,GEL,GE12,LIS - Georgia 2012,Integrated Household Survey (IHS),2012,2877
+313,Georgia,Wave IX,GEL,GE13,LIS - Georgia 2013,Integrated Household Survey (IHS),2013,2791
+727,Georgia,Wave IX,GEL,GE14,LIS - Georgia 2014,Integrated Household Survey (IHS),2014,2824
+728,Georgia,Wave X,GEL,GE15,LIS - Georgia 2015,Integrated Household Survey (IHS),2015,2783
+431,Georgia,Wave X,GEL,GE16,LIS - Georgia 2016,Integrated Household Survey (IHS),2016,2686
+729,Georgia,Wave X,GEL,GE17,LIS - Georgia 2017,Household Income and Expenditure Survey (HIES),2017,2170
+730,Georgia,Wave XI,GEL,GE18,LIS - Georgia 2018,Household Income and Expenditure Survey (HIES),2018,2742
+731,Georgia,Wave XI,GEL,GE19,LIS - Georgia 2019,Household Income and Expenditure Survey (HIES),2019,3243
+1012,Georgia,Wave XI,GEL,GE20,LIS - Georgia 2020,Household Income and Expenditure Survey (HIES),2020,3263
+1013,Georgia,Wave XII,GEL,GE21,LIS - Georgia 2021,Household Income and Expenditure Survey (HIES),2021,3421
+1144,Georgia,Wave XII,GEL,GE22,LIS - Georgia 2022,Household Income and Expenditure Survey (HIES),2022,3373
+33,Germany,Historical Wave,EUR,DE73,LIS - Germany 1973,Income and Consumer Survey (EVS),1973,46770
+34,Germany,Wave I,EUR,DE78,LIS - Germany 1978,Income and Consumer Survey (EVS),1978,46068
+35,Germany,Wave II,EUR,DE83,LIS - Germany 1983,Income and Consumer Survey (EVS),1983,42752
+16,Germany,Wave II,EUR,DE84,LIS - Germany 1984,German Socio-Economic Panel (GSOEP),1984,5322
+698,Germany,Wave II,EUR,DE85,LIS - Germany 1985,German Socio-Economic Panel (GSOEP),1985,5090
+697,Germany,Wave II,EUR,DE86,LIS - Germany 1986,German Socio-Economic Panel (GSOEP),1986,5026
+408,Germany,Wave II,EUR,DE87,LIS - Germany 1987,German Socio-Economic Panel (GSOEP),1987,4814
+696,Germany,Wave III,EUR,DE88,LIS - Germany 1988,German Socio-Economic Panel (GSOEP),1988,4690
+43,Germany,Wave III,EUR,DE89,LIS - Germany 1989,German Socio-Economic Panel (GSOEP),1989,4640
+695,Germany,Wave III,EUR,DE90,LIS - Germany 1990,German Socio-Economic Panel (GSOEP),1990,4669
+409,Germany,Wave III,EUR,DE91,LIS - Germany 1991,German Socio-Economic Panel (GSOEP),1991,6665
+694,Germany,Wave III,EUR,DE92,LIS - Germany 1992,German Socio-Economic Panel (GSOEP),1992,6637
+693,Germany,Wave IV,EUR,DE93,LIS - Germany 1993,German Socio-Economic Panel (GSOEP),1993,6559
+77,Germany,Wave IV,EUR,DE94,LIS - Germany 1994,German Socio-Economic Panel (GSOEP),1994,6768
+410,Germany,Wave IV,EUR,DE95,LIS - Germany 1995,German Socio-Economic Panel (GSOEP),1995,6699
+692,Germany,Wave IV,EUR,DE96,LIS - Germany 1996,German Socio-Economic Panel (GSOEP),1996,6621
+691,Germany,Wave IV,EUR,DE97,LIS - Germany 1997,German Socio-Economic Panel (GSOEP),1997,7492
+411,Germany,Wave V,EUR,DE98,LIS - Germany 1998,German Socio-Economic Panel (GSOEP),1998,7220
+690,Germany,Wave V,EUR,DE99,LIS - Germany 1999,German Socio-Economic Panel (GSOEP),1999,13082
+121,Germany,Wave V,EUR,DE00,LIS - Germany 2000,German Socio-Economic Panel (GSOEP),2000,11796
+412,Germany,Wave V,EUR,DE01,LIS - Germany 2001,German Socio-Economic Panel (GSOEP),2001,12320
+430,Germany,Wave V,EUR,DE02,LIS - Germany 2002,German Socio-Economic Panel (GSOEP),2002,11909
+429,Germany,Wave VI,EUR,DE03,LIS - Germany 2003,German Socio-Economic Panel (GSOEP),2003,11644
+197,Germany,Wave VI,EUR,DE04,LIS - Germany 2004,German Socio-Economic Panel (GSOEP),2004,11294
+428,Germany,Wave VI,EUR,DE05,LIS - Germany 2005,German Socio-Economic Panel (GSOEP),2005,12361
+416,Germany,Wave VII,EUR,DE06,LIS - Germany 2006,German Socio-Economic Panel (GSOEP),2006,11552
+221,Germany,Wave VII,EUR,DE07,LIS - Germany 2007,German Socio-Economic Panel (GSOEP),2007,10921
+427,Germany,Wave VII,EUR,DE08,LIS - Germany 2008,German Socio-Economic Panel (GSOEP),2008,10270
+426,Germany,Wave VIII,EUR,DE09,LIS - Germany 2009,German Socio-Economic Panel (GSOEP),2009,13888
+252,Germany,Wave VIII,EUR,DE10,LIS - Germany 2010,German Socio-Economic Panel (GSOEP),2010,16703
+417,Germany,Wave VIII,EUR,DE11,LIS - Germany 2011,German Socio-Economic Panel (GSOEP),2011,16397
+425,Germany,Wave IX,EUR,DE12,LIS - Germany 2012,German Socio-Economic Panel (GSOEP),2012,17992
+342,Germany,Wave IX,EUR,DE13,LIS - Germany 2013,German Socio-Economic Panel (GSOEP),2013,15946
+424,Germany,Wave IX,EUR,DE14,LIS - Germany 2014,German Socio-Economic Panel (GSOEP),2014,15908
+413,Germany,Wave X,EUR,DE15,LIS - Germany 2015,German Socio-Economic Panel (GSOEP),2015,14426
+465,Germany,Wave X,EUR,DE16,LIS - Germany 2016,German Socio-Economic Panel (GSOEP),2016,17516
+688,Germany,Wave X,EUR,DE17,LIS - Germany 2017,German Socio-Economic Panel (GSOEP),2017,18240
+689,Germany,Wave XI,EUR,DE18,LIS - Germany 2018,German Socio-Economic Panel (GSOEP),2018,18716
+833,Germany,Wave XI,EUR,DE19,LIS - Germany 2019,German Socio-Economic Panel (GSOEP),2019,19963
+1074,Germany,Wave XI,EUR,DE20,LIS - Germany 2020,German Socio-Economic Panel (GSOEP),2020,12573
+1247,Germany,Wave XII,EUR,DE21,LIS - Germany 2021,German Socio-Economic Panel (GSOEP),2021,20666
+1248,Germany,Wave XII,EUR,DE22,LIS - Germany 2022,German Socio-Economic Panel (GSOEP),2022,19182
+144,Greece,Wave IV,EUR,GR95,LIS - Greece 1995,European Community Household Panel (ECHP),1995,4893
+147,Greece,Wave V,EUR,GR00,LIS - Greece 2000,European Community Household Panel (ECHP),2000,3916
+1081,Greece,Wave V,EUR,GR02,LIS - Greece 2002,Survey on Income and Living Conditions (SILC),2002,6665
+1082,Greece,Wave VI,EUR,GR03,LIS - Greece 2003,Survey on Income and Living Conditions (SILC),2003,6252
+199,Greece,Wave VI,EUR,GR04,LIS - Greece 2004,Survey on Income and Living Conditions (SILC),2004,5568
+1083,Greece,Wave VI,EUR,GR05,LIS - Greece 2005,Survey on Income and Living Conditions (SILC),2005,5700
+1084,Greece,Wave VII,EUR,GR06,LIS - Greece 2006,Survey on Income and Living Conditions (SILC),2006,5643
+231,Greece,Wave VII,EUR,GR07,LIS - Greece 2007,Survey on Income and Living Conditions (SILC),2007,6504
+1085,Greece,Wave VII,EUR,GR08,LIS - Greece 2008,Survey on Income and Living Conditions (SILC),2008,7036
+1086,Greece,Wave VIII,EUR,GR09,LIS - Greece 2009,Survey on Income and Living Conditions (SILC),2009,7005
+241,Greece,Wave VIII,EUR,GR10,LIS - Greece 2010,Survey on Income and Living Conditions (SILC),2010,6029
+1087,Greece,Wave VIII,EUR,GR11,LIS - Greece 2011,Survey on Income and Living Conditions (SILC),2011,5626
+1088,Greece,Wave IX,EUR,GR12,LIS - Greece 2012,Survey on Income and Living Conditions (SILC),2012,7439
+343,Greece,Wave IX,EUR,GR13,LIS - Greece 2013,Survey on Income and Living Conditions (SILC),2013,8620
+1089,Greece,Wave IX,EUR,GR14,LIS - Greece 2014,Survey on Income and Living Conditions (SILC),2014,14096
+1090,Greece,Wave X,EUR,GR15,LIS - Greece 2015,Survey on Income and Living Conditions (SILC),2015,18255
+470,Greece,Wave X,EUR,GR16,LIS - Greece 2016,Survey on Income and Living Conditions (SILC),2016,22743
+1091,Greece,Wave X,EUR,GR17,LIS - Greece 2017,Survey on Income and Living Conditions (SILC),2017,24305
+1092,Greece,Wave XI,EUR,GR18,LIS - Greece 2018,Survey on Income and Living Conditions (SILC),2018,17914
+1093,Greece,Wave XI,EUR,GR19,LIS - Greece 2019,Survey on Income and Living Conditions (SILC),2019,15086
+1094,Greece,Wave XI,EUR,GR20,LIS - Greece 2020,Survey on Income and Living Conditions (SILC),2020,12617
+1095,Greece,Wave XII,EUR,GR21,LIS - Greece 2021,Survey on Income and Living Conditions (SILC),2021,10202
+205,Guatemala,Wave VII,GTQ,GT06,LIS - Guatemala 2006,National Survey of Living Conditions (ENCOVI),2006,13686
+356,Guatemala,Wave VIII,GTQ,GT11,LIS - Guatemala 2011,National Survey of Living Conditions (ENCOVI),2011,13482
+357,Guatemala,Wave IX,GTQ,GT14,LIS - Guatemala 2014,National Survey of Living Conditions (ENCOVI),2014,11536
+58,Hungary,Wave III,HUF,HU91,LIS - Hungary 1991,Hungarian Household Panel,1991,2019
+74,Hungary,Wave IV,HUF,HU94,LIS - Hungary 1994,Hungarian Household Panel,1994,1992
+112,Hungary,Wave V,HUF,HU99,LIS - Hungary 1999,Tárki Household Monitor Survey,1999,2013
+209,Hungary,Wave VI,HUF,HU05,LIS - Hungary 2005,Tárki Household Monitor Survey,2005,2058
+292,Hungary,Wave VII,HUF,HU07,LIS - Hungary 2007,Tárki Household Monitor Survey,2007,2024
+293,Hungary,Wave VIII,HUF,HU09,LIS - Hungary 2009,Tárki Household Monitor Survey,2009,2048
+294,Hungary,Wave IX,HUF,HU12,LIS - Hungary 2012,Tárki Household Monitor Survey,2012,2061
+401,Hungary,Wave X,HUF,HU15,LIS - Hungary 2015,Tárki Household Monitor Survey,2015,2772
+635,Iceland,Wave VI,ISK,IS03,LIS - Iceland 2003,EU Statistics on Income and Living Conditions (EU-SILC) Iceland (plus national variables),2003,2882
+285,Iceland,Wave VI,ISK,IS04,LIS - Iceland 2004,EU Statistics on Income and Living Conditions (EU-SILC) Iceland (plus national variables),2004,2928
+634,Iceland,Wave VI,ISK,IS05,LIS - Iceland 2005,EU Statistics on Income and Living Conditions (EU-SILC) Iceland (plus national variables),2005,2845
+633,Iceland,Wave VII,ISK,IS06,LIS - Iceland 2006,EU Statistics on Income and Living Conditions (EU-SILC) Iceland (plus national variables),2006,2872
+286,Iceland,Wave VII,ISK,IS07,LIS - Iceland 2007,EU Statistics on Income and Living Conditions (EU-SILC) Iceland (plus national variables),2007,2887
+632,Iceland,Wave VII,ISK,IS08,LIS - Iceland 2008,EU Statistics on Income and Living Conditions (EU-SILC) Iceland (plus national variables),2008,2903
+631,Iceland,Wave VIII,ISK,IS09,LIS - Iceland 2009,EU Statistics on Income and Living Conditions (EU-SILC) Iceland (plus national variables),2009,3021
+287,Iceland,Wave VIII,ISK,IS10,LIS - Iceland 2010,EU Statistics on Income and Living Conditions (EU-SILC) Iceland (plus national variables),2010,3018
+630,Iceland,Wave VIII,ISK,IS11,LIS - Iceland 2011,EU Statistics on Income and Living Conditions (EU-SILC) Iceland (plus national variables),2011,3091
+629,Iceland,Wave IX,ISK,IS12,LIS - Iceland 2012,EU Statistics on Income and Living Conditions (EU-SILC) Iceland (plus national variables),2012,3020
+364,Iceland,Wave IX,ISK,IS13,LIS - Iceland 2013,EU Statistics on Income and Living Conditions (EU-SILC) Iceland (plus national variables),2013,3001
+620,Iceland,Wave IX,ISK,IS14,LIS - Iceland 2014,EU Statistics on Income and Living Conditions (EU-SILC) Iceland (plus national variables),2014,2939
+621,Iceland,Wave X,ISK,IS15,LIS - Iceland 2015,EU Statistics on Income and Living Conditions (EU-SILC) Iceland (plus national variables),2015,2843
+622,Iceland,Wave X,ISK,IS16,LIS - Iceland 2016,EU Statistics on Income and Living Conditions (EU-SILC) Iceland (plus national variables),2016,2900
+623,Iceland,Wave X,ISK,IS17,LIS - Iceland 2017,EU Statistics on Income and Living Conditions (EU-SILC) Iceland (plus national variables),2017,2969
+223,India,Wave VI,INR,IN04,LIS - India 2004,India Human Development Survey (IHDS),2004,41554
+321,India,Wave VIII,INR,IN11,LIS - India 2011,India Human Development Survey (IHDS),2011,42152
+37,Ireland,Wave II,EUR,IE87,LIS - Ireland 1987,Survey of Income Distribution Poverty and Usage of State Services,1987,3294
+104,Ireland,Wave IV,EUR,IE94,LIS - Ireland 1994,Living in Ireland Survey / European Community Household Panel (ECHP),1994,3218
+113,Ireland,Wave IV,EUR,IE95,LIS - Ireland 1995,Living in Ireland Survey / European Community Household Panel (ECHP),1995,2869
+114,Ireland,Wave IV,EUR,IE96,LIS - Ireland 1996,Living in Ireland Survey / European Community Household Panel (ECHP),1996,2670
+137,Ireland,Wave V,EUR,IE00,LIS - Ireland 2000,Living in Ireland Survey / European Community Household Panel (ECHP),2000,2865
+499,Ireland,Wave V,EUR,IE02,LIS - Ireland 2002,Survey on Income and Living Conditions (SILC),2002,3090
+498,Ireland,Wave VI,EUR,IE03,LIS - Ireland 2003,Survey on Income and Living Conditions (SILC),2003,5477
+216,Ireland,Wave VI,EUR,IE04,LIS - Ireland 2004,Survey on Income and Living Conditions (SILC),2004,6085
+497,Ireland,Wave VI,EUR,IE05,LIS - Ireland 2005,Survey on Income and Living Conditions (SILC),2005,5836
+496,Ireland,Wave VII,EUR,IE06,LIS - Ireland 2006,Survey on Income and Living Conditions (SILC),2006,5608
+239,Ireland,Wave VII,EUR,IE07,LIS - Ireland 2007,Survey on Income and Living Conditions (SILC),2007,5247
+495,Ireland,Wave VII,EUR,IE08,LIS - Ireland 2008,Survey on Income and Living Conditions (SILC),2008,5183
+494,Ireland,Wave VIII,EUR,IE09,LIS - Ireland 2009,Survey on Income and Living Conditions (SILC),2009,4642
+253,Ireland,Wave VIII,EUR,IE10,LIS - Ireland 2010,Survey on Income and Living Conditions (SILC),2010,4333
+493,Ireland,Wave VIII,EUR,IE11,LIS - Ireland 2011,Survey on Income and Living Conditions (SILC),2011,4592
+492,Ireland,Wave IX,EUR,IE12,LIS - Ireland 2012,Survey on Income and Living Conditions (SILC),2012,4922
+375,Ireland,Wave IX,EUR,IE13,LIS - Ireland 2013,Survey on Income and Living Conditions (SILC),2013,5486
+491,Ireland,Wave IX,EUR,IE14,LIS - Ireland 2014,Survey on Income and Living Conditions (SILC),2014,5452
+490,Ireland,Wave X,EUR,IE15,LIS - Ireland 2015,Survey on Income and Living Conditions (SILC),2015,5218
+489,Ireland,Wave X,EUR,IE16,LIS - Ireland 2016,Survey on Income and Living Conditions (SILC),2016,5029
+488,Ireland,Wave X,EUR,IE17,LIS - Ireland 2017,Survey on Income and Living Conditions (SILC),2017,4382
+826,Ireland,Wave XI,EUR,IE18,LIS - Ireland 2018,Survey on Income and Living Conditions (SILC),2018,4183
+827,Ireland,Wave XI,EUR,IE19,LIS - Ireland 2019,Survey on Income and Living Conditions (SILC),2019,4224
+1059,Ireland,Wave XI,EUR,IE20,LIS - Ireland 2020,Survey on Income and Living Conditions (SILC),2020,4846
+1060,Ireland,Wave XII,EUR,IE21,LIS - Ireland 2021,Survey on Income and Living Conditions (SILC),2021,4660
+1264,Ireland,Wave XII,EUR,IE22,LIS - Ireland 2022,Survey on Income and Living Conditions (SILC),2022,4191
+1265,Ireland,Wave XII,EUR,IE23,LIS - Ireland 2023,Survey on Income and Living Conditions (SILC),2023,4885
+1,Israel,Wave I,ILS,IL79,LIS - Israel 1979,Household Expenditure Survey,1979,2271
+17,Israel,Wave II,ILS,IL86,LIS - Israel 1986,Household Expenditure Survey,1986,5000
+65,Israel,Wave III,ILS,IL92,LIS - Israel 1992,Household Expenditure Survey,1992,5212
+90,Israel,Wave IV,ILS,IL97,LIS - Israel 1997,Household Expenditure Survey,1997,5230
+135,Israel,Wave V,ILS,IL01,LIS - Israel 2001,Household Expenditure Survey,2001,5787
+595,Israel,Wave V,ILS,IL02,LIS - Israel 2002,Household Expenditure Survey,2002,6227
+596,Israel,Wave VI,ILS,IL03,LIS - Israel 2003,Household Expenditure Survey,2003,6218
+597,Israel,Wave VI,ILS,IL04,LIS - Israel 2004,Household Expenditure Survey,2004,6132
+194,Israel,Wave VI,ILS,IL05,LIS - Israel 2005,Household Expenditure Survey,2005,6272
+598,Israel,Wave VII,ILS,IL06,LIS - Israel 2006,Household Expenditure Survey,2006,6259
+224,Israel,Wave VII,ILS,IL07,LIS - Israel 2007,Household Expenditure Survey,2007,6173
+599,Israel,Wave VII,ILS,IL08,LIS - Israel 2008,Household Expenditure Survey,2008,5971
+600,Israel,Wave VIII,ILS,IL09,LIS - Israel 2009,Household Expenditure Survey,2009,6270
+259,Israel,Wave VIII,ILS,IL10,LIS - Israel 2010,Household Expenditure Survey,2010,6168
+601,Israel,Wave VIII,ILS,IL11,LIS - Israel 2011,Household Expenditure Survey,2011,6051
+315,Israel,Wave IX,ILS,IL12,LIS - Israel 2012,Household Expenditure Survey,2012,8742
+602,Israel,Wave IX,ILS,IL13,LIS - Israel 2013,Household Expenditure Survey,2013,9507
+421,Israel,Wave IX,ILS,IL14,LIS - Israel 2014,Household Expenditure Survey,2014,8465
+603,Israel,Wave X,ILS,IL15,LIS - Israel 2015,Household Expenditure Survey,2015,8550
+415,Israel,Wave X,ILS,IL16,LIS - Israel 2016,Household Expenditure Survey,2016,8903
+604,Israel,Wave X,ILS,IL17,LIS - Israel 2017,Household Expenditure Survey,2017,9017
+605,Israel,Wave XI,ILS,IL18,LIS - Israel 2018,Household Expenditure Survey,2018,8792
+1006,Israel,Wave XI,ILS,IL19,LIS - Israel 2019,Household Expenditure Survey,2019,7827
+1007,Israel,Wave XI,ILS,IL20,LIS - Israel 2020,Household Expenditure Survey,2020,5593
+1008,Israel,Wave XII,ILS,IL21,LIS - Israel 2021,Household Expenditure Survey,2021,6057
+1273,Israel,Wave XII,ILS,IL22,LIS - Israel 2022,Household Expenditure Survey,2022,5478
+1026,Italy,Historical Wave,EUR,IT77,LIS - Italy 1977,Survey of Household Income and Wealth (SHIW),1977,2915
+1027,Italy,Wave I,EUR,IT78,LIS - Italy 1978,Survey of Household Income and Wealth (SHIW),1978,3044
+1028,Italy,Wave I,EUR,IT79,LIS - Italy 1979,Survey of Household Income and Wealth (SHIW),1979,2886
+1029,Italy,Wave I,EUR,IT80,LIS - Italy 1980,Survey of Household Income and Wealth (SHIW),1980,2980
+1030,Italy,Wave I,EUR,IT81,LIS - Italy 1981,Survey of Household Income and Wealth (SHIW),1981,4091
+1031,Italy,Wave I,EUR,IT82,LIS - Italy 1982,Survey of Household Income and Wealth (SHIW),1982,3967
+1032,Italy,Wave II,EUR,IT83,LIS - Italy 1983,Survey of Household Income and Wealth (SHIW),1983,4107
+1033,Italy,Wave II,EUR,IT84,LIS - Italy 1984,Survey of Household Income and Wealth (SHIW),1984,4172
+13,Italy,Wave II,EUR,IT86,LIS - Italy 1986,Survey of Household Income and Wealth (SHIW),1986,8022
+128,Italy,Wave II,EUR,IT87,LIS - Italy 1987,Survey of Household Income and Wealth (SHIW),1987,7328
+129,Italy,Wave III,EUR,IT89,LIS - Italy 1989,Survey of Household Income and Wealth (SHIW),1989,8274
+51,Italy,Wave III,EUR,IT91,LIS - Italy 1991,Survey of Household Income and Wealth (SHIW),1991,8188
+130,Italy,Wave IV,EUR,IT93,LIS - Italy 1993,Survey of Household Income and Wealth (SHIW),1993,8089
+81,Italy,Wave IV,EUR,IT95,LIS - Italy 1995,Survey of Household Income and Wealth (SHIW),1995,8135
+131,Italy,Wave V,EUR,IT98,LIS - Italy 1998,Survey of Household Income and Wealth (SHIW),1998,7147
+123,Italy,Wave V,EUR,IT00,LIS - Italy 2000,Survey of Household Income and Wealth (SHIW),2000,8001
+1034,Italy,Wave V,EUR,IT02,LIS - Italy 2002,Survey of Household Income and Wealth (SHIW),2002,8011
+198,Italy,Wave VI,EUR,IT04,LIS - Italy 2004,Survey of Household Income and Wealth (SHIW),2004,8012
+1035,Italy,Wave VII,EUR,IT06,LIS - Italy 2006,Survey of Household Income and Wealth (SHIW),2006,7768
+233,Italy,Wave VII,EUR,IT08,LIS - Italy 2008,Survey of Household Income and Wealth (SHIW),2008,7977
+235,Italy,Wave VIII,EUR,IT10,LIS - Italy 2010,Survey of Household Income and Wealth (SHIW),2010,7951
+1036,Italy,Wave IX,EUR,IT12,LIS - Italy 2012,Survey of Household Income and Wealth (SHIW),2012,8151
+340,Italy,Wave IX,EUR,IT14,LIS - Italy 2014,Survey of Household Income and Wealth (SHIW),2014,8156
+472,Italy,Wave X,EUR,IT16,LIS - Italy 2016,Survey of Household Income and Wealth (SHIW),2016,7420
+957,Italy,Wave XI,EUR,IT20,LIS - Italy 2020,Survey of Household Income and Wealth (SHIW),2020,6239
+1272,Italy,Wave XII,EUR,IT22,LIS - Italy 2022,Survey of Household Income and Wealth (SHIW),2022,9641
+434,Ivory Coast,Wave V,XOF,CI02,LIS - Ivory Coast 2002,Household Living Standards Survey (ENV),2002,10800
+433,Ivory Coast,Wave VII,XOF,CI08,LIS - Ivory Coast 2008,Household Living Standards Survey (ENV),2008,12600
+432,Ivory Coast,Wave X,XOF,CI15,LIS - Ivory Coast 2015,Household Living Standards Survey (ENV),2015,12899
+245,Japan,Wave VII,JPY,JP08,LIS - Japan 2008,Japan Household Panel Survey (JHPS/KHPS),2008,7426
+1169,Japan,Wave VIII,JPY,JP09,LIS - Japan 2009,Japan Household Panel Survey (JHPS/KHPS),2009,6646
+373,Japan,Wave VIII,JPY,JP10,LIS - Japan 2010,Japan Household Panel Survey (JHPS/KHPS),2010,6141
+1170,Japan,Wave VIII,JPY,JP11,LIS - Japan 2011,Japan Household Panel Survey (JHPS/KHPS),2011,6641
+1171,Japan,Wave IX,JPY,JP12,LIS - Japan 2012,Japan Household Panel Survey (JHPS/KHPS),2012,6079
+374,Japan,Wave IX,JPY,JP13,LIS - Japan 2013,Japan Household Panel Survey (JHPS/KHPS),2013,5594
+1172,Japan,Wave IX,JPY,JP14,LIS - Japan 2014,Japan Household Panel Survey (JHPS/KHPS),2014,5229
+1173,Japan,Wave X,JPY,JP15,LIS - Japan 2015,Japan Household Panel Survey (JHPS/KHPS),2015,4887
+1174,Japan,Wave X,JPY,JP16,LIS - Japan 2016,Japan Household Panel Survey (JHPS/KHPS),2016,4516
+1175,Japan,Wave X,JPY,JP17,LIS - Japan 2017,Japan Household Panel Survey (JHPS/KHPS),2017,4170
+1176,Japan,Wave XI,JPY,JP18,LIS - Japan 2018,Japan Household Panel Survey (JHPS/KHPS),2018,6044
+1177,Japan,Wave XI,JPY,JP19,LIS - Japan 2019,Japan Household Panel Survey (JHPS/KHPS),2019,5321
+1178,Japan,Wave XI,JPY,JP20,LIS - Japan 2020,Japan Household Panel Survey (JHPS/KHPS),2020,4639
+506,Lithuania,Wave VIII,EUR,LT09,LIS - Lithuania 2009,Survey on Income and Living Conditions (SILC),2009,5314
+388,Lithuania,Wave VIII,EUR,LT10,LIS - Lithuania 2010,Survey on Income and Living Conditions (SILC),2010,5200
+505,Lithuania,Wave VIII,EUR,LT11,LIS - Lithuania 2011,Survey on Income and Living Conditions (SILC),2011,5394
+504,Lithuania,Wave IX,EUR,LT12,LIS - Lithuania 2012,Survey on Income and Living Conditions (SILC),2012,5142
+389,Lithuania,Wave IX,EUR,LT13,LIS - Lithuania 2013,Survey on Income and Living Conditions (SILC),2013,5194
+503,Lithuania,Wave IX,EUR,LT14,LIS - Lithuania 2014,Survey on Income and Living Conditions (SILC),2014,4849
+502,Lithuania,Wave X,EUR,LT15,LIS - Lithuania 2015,Survey on Income and Living Conditions (SILC),2015,4808
+501,Lithuania,Wave X,EUR,LT16,LIS - Lithuania 2016,Survey on Income and Living Conditions (SILC),2016,4944
+500,Lithuania,Wave X,EUR,LT17,LIS - Lithuania 2017,Survey on Income and Living Conditions (SILC),2017,4905
+684,Lithuania,Wave XI,EUR,LT18,LIS - Lithuania 2018,Survey on Income and Living Conditions (SILC),2018,5131
+1003,Lithuania,Wave XI,EUR,LT19,LIS - Lithuania 2019,Survey on Income and Living Conditions (SILC),2019,5146
+1004,Lithuania,Wave XI,EUR,LT20,LIS - Lithuania 2020,Survey on Income and Living Conditions (SILC),2020,5649
+1137,Lithuania,Wave XII,EUR,LT21,LIS - Lithuania 2021,Survey on Income and Living Conditions (SILC),2021,5955
+1322,Lithuania,Wave XII,EUR,LT22,LIS - Lithuania 2022,Survey on Income and Living Conditions (SILC),2022,6377
+1323,Lithuania,Wave XII,EUR,LT23,LIS - Lithuania 2023,Survey on Income and Living Conditions (SILC),2023,6712
+20,Luxembourg,Wave II,EUR,LU85,LIS - Luxembourg 1985,Socio-economic Panel Living in Luxembourg (PSELL I),1985,1792
+848,Luxembourg,Wave II,EUR,LU86,LIS - Luxembourg 1986,Socio-economic Panel Living in Luxembourg (PSELL I),1986,1649
+849,Luxembourg,Wave II,EUR,LU87,LIS - Luxembourg 1987,Socio-economic Panel Living in Luxembourg (PSELL I),1987,1695
+850,Luxembourg,Wave III,EUR,LU88,LIS - Luxembourg 1988,Socio-economic Panel Living in Luxembourg (PSELL I),1988,1663
+851,Luxembourg,Wave III,EUR,LU89,LIS - Luxembourg 1989,Socio-economic Panel Living in Luxembourg (PSELL I),1989,1677
+852,Luxembourg,Wave III,EUR,LU90,LIS - Luxembourg 1990,Socio-economic Panel Living in Luxembourg (PSELL I),1990,1955
+64,Luxembourg,Wave III,EUR,LU91,LIS - Luxembourg 1991,Socio-economic Panel Living in Luxembourg (PSELL I),1991,1921
+853,Luxembourg,Wave III,EUR,LU92,LIS - Luxembourg 1992,Socio-economic Panel Living in Luxembourg (PSELL I),1992,1890
+854,Luxembourg,Wave IV,EUR,LU93,LIS - Luxembourg 1993,Socio-economic Panel Living in Luxembourg (PSELL I),1993,1812
+78,Luxembourg,Wave IV,EUR,LU94,LIS - Luxembourg 1994,Socio-economic Panel Living in Luxembourg (PSELL II) / European Community Household Panel (ECHP),1994,2977
+855,Luxembourg,Wave IV,EUR,LU95,LIS - Luxembourg 1995,Socio-economic Panel Living in Luxembourg (PSELL II) / European Community Household Panel (ECHP),1995,2472
+856,Luxembourg,Wave IV,EUR,LU96,LIS - Luxembourg 1996,Socio-economic Panel Living in Luxembourg (PSELL II) / European Community Household Panel (ECHP),1996,2654
+126,Luxembourg,Wave IV,EUR,LU97,LIS - Luxembourg 1997,Socio-economic Panel Living in Luxembourg (PSELL II) / European Community Household Panel (ECHP),1997,2524
+857,Luxembourg,Wave V,EUR,LU98,LIS - Luxembourg 1998,Socio-economic Panel Living in Luxembourg (PSELL II) / European Community Household Panel (ECHP),1998,2554
+858,Luxembourg,Wave V,EUR,LU99,LIS - Luxembourg 1999,Socio-economic Panel Living in Luxembourg (PSELL II) / European Community Household Panel (ECHP),1999,2374
+127,Luxembourg,Wave V,EUR,LU00,LIS - Luxembourg 2000,Socio-economic Panel Living in Luxembourg (PSELL II) / European Community Household Panel (ECHP),2000,2433
+859,Luxembourg,Wave V,EUR,LU01,LIS - Luxembourg 2001,Socio-economic Panel Living in Luxembourg (PSELL II) / European Community Household Panel (ECHP),2001,2295
+860,Luxembourg,Wave V,EUR,LU02,LIS - Luxembourg 2002,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),2002,3534
+861,Luxembourg,Wave VI,EUR,LU03,LIS - Luxembourg 2003,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),2003,3571
+188,Luxembourg,Wave VI,EUR,LU04,LIS - Luxembourg 2004,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),2004,3622
+862,Luxembourg,Wave VI,EUR,LU05,LIS - Luxembourg 2005,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),2005,3836
+863,Luxembourg,Wave VII,EUR,LU06,LIS - Luxembourg 2006,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),2006,3885
+257,Luxembourg,Wave VII,EUR,LU07,LIS - Luxembourg 2007,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),2007,3779
+864,Luxembourg,Wave VII,EUR,LU08,LIS - Luxembourg 2008,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),2008,4249
+865,Luxembourg,Wave VIII,EUR,LU09,LIS - Luxembourg 2009,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),2009,4876
+256,Luxembourg,Wave VIII,EUR,LU10,LIS - Luxembourg 2010,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),2010,5464
+866,Luxembourg,Wave VIII,EUR,LU11,LIS - Luxembourg 2011,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),2011,6031
+867,Luxembourg,Wave IX,EUR,LU12,LIS - Luxembourg 2012,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),2012,3770
+339,Luxembourg,Wave IX,EUR,LU13,LIS - Luxembourg 2013,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),2013,3879
+868,Luxembourg,Wave IX,EUR,LU14,LIS - Luxembourg 2014,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),2014,3474
+718,Luxembourg,Wave X,EUR,LU15,LIS - Luxembourg 2015,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),2015,3836
+719,Luxembourg,Wave X,EUR,LU16,LIS - Luxembourg 2016,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),2016,3972
+720,Luxembourg,Wave X,EUR,LU17,LIS - Luxembourg 2017,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),2017,3833
+721,Luxembourg,Wave XI,EUR,LU18,LIS - Luxembourg 2018,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),2018,3842
+831,Luxembourg,Wave XI,EUR,LU19,LIS - Luxembourg 2019,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),2019,2783
+1097,Luxembourg,Wave XI,EUR,LU20,LIS - Luxembourg 2020,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),2020,4080
+1098,Luxembourg,Wave XII,EUR,LU21,LIS - Luxembourg 2021,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),2021,3911
+1233,Luxembourg,Wave XII,EUR,LU22,LIS - Luxembourg 2022,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),2022,4492
+1234,Luxembourg,Wave XII,EUR,LU23,LIS - Luxembourg 2023,Socio-economic Panel Living in Luxembourg (PSELL III) / Survey on Income and Living Conditions (SILC),2023,5690
+532,Mali,Wave IX,XOF,ML14,LIS - Mali 2014,Modular and Permanent Household Survey (EMOP),2014,6057
+533,Mali,Wave X,XOF,ML15,LIS - Mali 2015,Modular and Permanent Household Survey (EMOP),2015,5881
+534,Mali,Wave X,XOF,ML16,LIS - Mali 2016,Modular and Permanent Household Survey (EMOP),2016,5915
+535,Mali,Wave X,XOF,ML17,LIS - Mali 2017,Modular and Permanent Household Survey (EMOP),2017,6094
+486,Mali,Wave XI,XOF,ML18,LIS - Mali 2018,Modular and Permanent Household Survey (EMOP),2018,5674
+487,Mali,Wave XI,XOF,ML19,LIS - Mali 2019,Modular and Permanent Household Survey (EMOP),2019,6628
+832,Mali,Wave XI,XOF,ML20,LIS - Mali 2020,Modular and Permanent Household Survey (EMOP),2020,6703
+1312,Mali,Wave XII,XOF,ML22,LIS - Mali 2022,Modular and Permanent Household Survey (EMOP),2022,7749
+1313,Mali,Wave XII,XOF,ML23,LIS - Mali 2023,Modular and Permanent Household Survey (EMOP),2023,8332
+1314,Mali,Wave XIII,XOF,ML24,LIS - Mali 2024,Modular and Permanent Household Survey (EMOP),2024,12698
+101,Mexico,Wave II,MXN,MX84,LIS - Mexico 1984,Household Income and Expenditure Survey (ENIGH),1984,4735
+100,Mexico,Wave III,MXN,MX89,LIS - Mexico 1989,Household Income and Expenditure Survey (ENIGH),1989,11531
+99,Mexico,Wave III,MXN,MX92,LIS - Mexico 1992,Household Income and Expenditure Survey (ENIGH),1992,10530
+98,Mexico,Wave IV,MXN,MX94,LIS - Mexico 1994,Household Income and Expenditure Survey (ENIGH),1994,12815
+97,Mexico,Wave IV,MXN,MX96,LIS - Mexico 1996,Household Income and Expenditure Survey (ENIGH),1996,14042
+96,Mexico,Wave V,MXN,MX98,LIS - Mexico 1998,Household Income and Expenditure Survey (ENIGH),1998,10952
+136,Mexico,Wave V,MXN,MX00,LIS - Mexico 2000,Household Income and Expenditure Survey (ENIGH),2000,10108
+138,Mexico,Wave V,MXN,MX02,LIS - Mexico 2002,Household Income and Expenditure Survey (ENIGH),2002,17167
+173,Mexico,Wave VI,MXN,MX04,LIS - Mexico 2004,Household Income and Expenditure Survey (ENIGH),2004,22595
+662,Mexico,Wave VI,MXN,MX05,LIS - Mexico 2005,Household Income and Expenditure Survey (ENIGH),2005,23174
+663,Mexico,Wave VII,MXN,MX06,LIS - Mexico 2006,Household Income and Expenditure Survey (ENIGH),2006,20875
+275,Mexico,Wave VII,MXN,MX08,LIS - Mexico 2008,Household Income and Expenditure Survey (ENIGH),2008,29468
+276,Mexico,Wave VIII,MXN,MX10,LIS - Mexico 2010,Household Income and Expenditure Survey (ENIGH),2010,27655
+320,Mexico,Wave IX,MXN,MX12,LIS - Mexico 2012,Household Income and Expenditure Survey (ENIGH),2012,9002
+459,Mexico,Wave IX,MXN,MX14,LIS - Mexico 2014,Household Income and Expenditure Survey (ENIGH),2014,19479
+460,Mexico,Wave X,MXN,MX16,LIS - Mexico 2016,Household Income and Expenditure Survey (ENIGH),2016,70311
+461,Mexico,Wave XI,MXN,MX18,LIS - Mexico 2018,Household Income and Expenditure Survey (ENIGH),2018,74647
+1005,Mexico,Wave XI,MXN,MX20,LIS - Mexico 2020,Household Income and Expenditure Survey (ENIGH),2020,89006
+1014,Mexico,Wave XII,MXN,MX22,LIS - Mexico 2022,Household Income and Expenditure Survey (ENIGH),2022,90102
+1318,Mexico,Wave XIII,MXN,MX24,LIS - Mexico 2024,Household Income and Expenditure Survey (ENIGH),2024,91414
+10,Netherlands,Wave II,EUR,NL83,LIS - Netherlands 1983,Amenities and Services Utilization Survey (AVO),1983,4833
+21,Netherlands,Wave II,EUR,NL87,LIS - Netherlands 1987,Amenities and Services Utilization Survey (AVO),1987,4190
+55,Netherlands,Wave III,EUR,NL90,LIS - Netherlands 1990,Amenities and Services Utilization Survey (AVO),1990,4378
+83,Netherlands,Wave IV,EUR,NL93,LIS - Netherlands 1993,Socio-Economic Panel Survey (SEP),1993,5187
+125,Netherlands,Wave V,EUR,NL99,LIS - Netherlands 1999,Socio-Economic Panel Survey (SEP),1999,5007
+217,Netherlands,Wave VI,EUR,NL04,LIS - Netherlands 2004,Survey on Income and Living Conditions (SILC),2004,9356
+1124,Netherlands,Wave VI,EUR,NL05,LIS - Netherlands 2005,Survey on Income and Living Conditions (SILC),2005,8986
+1125,Netherlands,Wave VII,EUR,NL06,LIS - Netherlands 2006,Survey on Income and Living Conditions (SILC),2006,10219
+264,Netherlands,Wave VII,EUR,NL07,LIS - Netherlands 2007,Survey on Income and Living Conditions (SILC),2007,10337
+1126,Netherlands,Wave VII,EUR,NL08,LIS - Netherlands 2008,Survey on Income and Living Conditions (SILC),2008,9728
+1127,Netherlands,Wave VIII,EUR,NL09,LIS - Netherlands 2009,Survey on Income and Living Conditions (SILC),2009,10134
+265,Netherlands,Wave VIII,EUR,NL10,LIS - Netherlands 2010,Survey on Income and Living Conditions (SILC),2010,10492
+1128,Netherlands,Wave VIII,EUR,NL11,LIS - Netherlands 2011,Survey on Income and Living Conditions (SILC),2011,10166
+1129,Netherlands,Wave IX,EUR,NL12,LIS - Netherlands 2012,Survey on Income and Living Conditions (SILC),2012,10131
+346,Netherlands,Wave IX,EUR,NL13,LIS - Netherlands 2013,Survey on Income and Living Conditions (SILC),2013,10174
+1130,Netherlands,Wave IX,EUR,NL14,LIS - Netherlands 2014,Survey on Income and Living Conditions (SILC),2014,9806
+655,Netherlands,Wave X,EUR,NL15,LIS - Netherlands 2015,Survey on Income and Living Conditions (SILC),2015,12748
+656,Netherlands,Wave X,EUR,NL16,LIS - Netherlands 2016,Survey on Income and Living Conditions (SILC),2016,13328
+657,Netherlands,Wave X,EUR,NL17,LIS - Netherlands 2017,Survey on Income and Living Conditions (SILC),2017,12493
+658,Netherlands,Wave XI,EUR,NL18,LIS - Netherlands 2018,Survey on Income and Living Conditions (SILC),2018,13764
+1131,Netherlands,Wave XI,EUR,NL19,LIS - Netherlands 2019,Survey on Income and Living Conditions (SILC),2019,13211
+1132,Netherlands,Wave XI,EUR,NL20,LIS - Netherlands 2020,Survey on Income and Living Conditions (SILC),2020,15242
+1133,Netherlands,Wave XII,EUR,NL21,LIS - Netherlands 2021,Survey on Income and Living Conditions (SILC),2021,14356
+4,Norway,Wave I,NOK,NO79,LIS - Norway 1979,Income Distribution Survey,1979,10414
+41,Norway,Wave II,NOK,NO86,LIS - Norway 1986,Income Distribution Survey,1986,4975
+54,Norway,Wave III,NOK,NO91,LIS - Norway 1991,Income Distribution Survey,1991,8073
+80,Norway,Wave IV,NOK,NO95,LIS - Norway 1995,Income Distribution Survey,1995,10127
+124,Norway,Wave V,NOK,NO00,LIS - Norway 2000,Income Distribution Survey,2000,12919
+193,Norway,Wave VI,NOK,NO04,LIS - Norway 2004,Income Distribution Survey,2004,13131
+263,Norway,Wave VII,NOK,NO07,LIS - Norway 2007,Household Income Statistics,2007,217884
+267,Norway,Wave VIII,NOK,NO10,LIS - Norway 2010,Household Income Statistics,2010,228200
+317,Norway,Wave IX,NOK,NO13,LIS - Norway 2013,Household Income Statistics,2013,235732
+626,Norway,Wave X,NOK,NO16,LIS - Norway 2016,Household Income Statistics,2016,243915
+828,Norway,Wave XI,NOK,NO19,LIS - Norway 2019,Household Income Statistics,2019,257116
+870,Norway,Wave XI,NOK,NO20,LIS - Norway 2020,Household Income Statistics,2020,261320
+1015,Norway,Wave XII,NOK,NO21,LIS - Norway 2021,Household Income Statistics,2021,267495
+1209,Norway,Wave XII,NOK,NO22,LIS - Norway 2022,Household Income Statistics,2022,269886
+480,Palestine,Wave X,ILS,PS17,LIS - Palestine 2017,Palestine Expenditure and Consumption Survey (PECS),2017,3736
+1232,Palestine,Wave XII,ILS,PS23,LIS - Palestine 2023,Palestine Expenditure and Consumption Survey (PECS),2023,3607
+1274,Panama,Wave IV,PAB,PA96,LIS - Panama 1996,Continuous Household Survey (ECH),1996,9764
+1275,Panama,Wave IV,PAB,PA97,LIS - Panama 1997,Continuous Household Survey (ECH),1997,9897
+1276,Panama,Wave V,PAB,PA98,LIS - Panama 1998,Continuous Household Survey (ECH),1998,9884
+1277,Panama,Wave V,PAB,PA99,LIS - Panama 1999,Continuous Household Survey (ECH),1999,10229
+1278,Panama,Wave V,PAB,PA00,LIS - Panama 2000,Continuous Household Survey (ECH),2000,10191
+1279,Panama,Wave V,PAB,PA01,LIS - Panama 2001,Continuous Household Survey (ECH),2001,13466
+1280,Panama,Wave V,PAB,PA02,LIS - Panama 2002,Continuous Household Survey (ECH),2002,13404
+1281,Panama,Wave VI,PAB,PA03,LIS - Panama 2003,Continuous Household Survey (ECH),2003,13498
+1282,Panama,Wave VI,PAB,PA04,LIS - Panama 2004,Continuous Household Survey (ECH),2004,13642
+1283,Panama,Wave VI,PAB,PA05,LIS - Panama 2005,Continuous Household Survey (ECH),2005,12753
+1284,Panama,Wave VII,PAB,PA06,LIS - Panama 2006,Continuous Household Survey (ECH),2006,12865
+309,Panama,Wave VII,PAB,PA07,LIS - Panama 2007,Continuous Household Survey (ECH),2007,13091
+1285,Panama,Wave VII,PAB,PA08,LIS - Panama 2008,Continuous Household Survey (ECH),2008,13143
+1286,Panama,Wave VIII,PAB,PA09,LIS - Panama 2009,Continuous Household Survey (ECH),2009,13386
+310,Panama,Wave VIII,PAB,PA10,LIS - Panama 2010,Continuous Household Survey (ECH),2010,13391
+1287,Panama,Wave VIII,PAB,PA11,LIS - Panama 2011,Continuous Household Survey (ECH),2011,12379
+1288,Panama,Wave IX,PAB,PA12,LIS - Panama 2012,Continuous Household Survey (ECH),2012,12298
+311,Panama,Wave IX,PAB,PA13,LIS - Panama 2013,Continuous Household Survey (ECH),2013,11905
+1289,Panama,Wave IX,PAB,PA14,LIS - Panama 2014,Continuous Household Survey (ECH),2014,11857
+1290,Panama,Wave X,PAB,PA15,LIS - Panama 2015,Continuous Household Survey (ECH),2015,11705
+529,Panama,Wave X,PAB,PA16,LIS - Panama 2016,Continuous Household Survey (ECH),2016,11610
+1291,Panama,Wave X,PAB,PA17,LIS - Panama 2017,Continuous Household Survey (ECH),2017,11277
+1292,Panama,Wave XI,PAB,PA18,LIS - Panama 2018,Continuous Household Survey (ECH),2018,11101
+1293,Panama,Wave XI,PAB,PA19,LIS - Panama 2019,Continuous Household Survey (ECH),2019,11606
+700,Paraguay,Wave IV,PYG,PY97,LIS - Paraguay 1997,Permanent Household Survey (EPH),1997,4353
+701,Paraguay,Wave V,PYG,PY99,LIS - Paraguay 1999,Permanent Household Survey (EPH),1999,5101
+406,Paraguay,Wave V,PYG,PY00,LIS - Paraguay 2000,Permanent Household Survey (EPH),2000,8131
+702,Paraguay,Wave V,PYG,PY02,LIS - Paraguay 2002,Permanent Household Survey (EPH),2002,3789
+703,Paraguay,Wave VI,PYG,PY03,LIS - Paraguay 2003,Permanent Household Survey (EPH),2003,9591
+405,Paraguay,Wave VI,PYG,PY04,LIS - Paraguay 2004,Permanent Household Survey (EPH),2004,7823
+704,Paraguay,Wave VI,PYG,PY05,LIS - Paraguay 2005,Permanent Household Survey (EPH),2005,4464
+705,Paraguay,Wave VII,PYG,PY06,LIS - Paraguay 2006,Permanent Household Survey (EPH),2006,5292
+322,Paraguay,Wave VII,PYG,PY07,LIS - Paraguay 2007,Permanent Household Survey (EPH),2007,4812
+706,Paraguay,Wave VII,PYG,PY08,LIS - Paraguay 2008,Permanent Household Survey (EPH),2008,4601
+707,Paraguay,Wave VIII,PYG,PY09,LIS - Paraguay 2009,Permanent Household Survey (EPH),2009,4439
+323,Paraguay,Wave VIII,PYG,PY10,LIS - Paraguay 2010,Permanent Household Survey (EPH),2010,5003
+708,Paraguay,Wave VIII,PYG,PY11,LIS - Paraguay 2011,Permanent Household Survey (EPH),2011,4894
+709,Paraguay,Wave IX,PYG,PY12,LIS - Paraguay 2012,Permanent Household Survey (EPH),2012,5288
+324,Paraguay,Wave IX,PYG,PY13,LIS - Paraguay 2013,Permanent Household Survey (EPH),2013,5424
+710,Paraguay,Wave IX,PYG,PY14,LIS - Paraguay 2014,Permanent Household Survey (EPH),2014,5165
+711,Paraguay,Wave X,PYG,PY15,LIS - Paraguay 2015,Permanent Household Survey (EPH),2015,8229
+404,Paraguay,Wave X,PYG,PY16,LIS - Paraguay 2016,Permanent Household Survey (EPH),2016,10219
+712,Paraguay,Wave X,PYG,PY17,LIS - Paraguay 2017,Permanent Household Survey (EPH),2017,9570
+713,Paraguay,Wave XI,PYG,PY18,LIS - Paraguay 2018,Permanent Household Survey (EPH),2018,4999
+714,Paraguay,Wave XI,PYG,PY19,LIS - Paraguay 2019,Permanent Household Survey (EPH),2019,5099
+715,Paraguay,Wave XI,PYG,PY20,LIS - Paraguay 2020,Permanent Household Survey (EPH),2020,4842
+1294,Paraguay,Wave XII,PYG,PY21,LIS - Paraguay 2021,Permanent Household Survey (EPH),2021,4646
+1295,Paraguay,Wave XII,PYG,PY22,LIS - Paraguay 2022,Permanent Household Continuous Survey (EPHC),2022,17972
+1296,Paraguay,Wave XII,PYG,PY23,LIS - Paraguay 2023,Permanent Household Continuous Survey (EPHC),2023,17037
+1297,Paraguay,Wave XIII,PYG,PY24,LIS - Paraguay 2024,Permanent Household Continuous Survey (EPHC),2024,17242
+203,Peru,Wave VI,PEN,PE04,LIS - Peru 2004,National Household Survey (ENAHO),2004,19502
+815,Peru,Wave VI,PEN,PE05,LIS - Peru 2005,National Household Survey (ENAHO),2005,19895
+816,Peru,Wave VII,PEN,PE06,LIS - Peru 2006,National Household Survey (ENAHO),2006,20577
+297,Peru,Wave VII,PEN,PE07,LIS - Peru 2007,National Household Survey (ENAHO),2007,22204
+817,Peru,Wave VII,PEN,PE08,LIS - Peru 2008,National Household Survey (ENAHO),2008,21502
+818,Peru,Wave VIII,PEN,PE09,LIS - Peru 2009,National Household Survey (ENAHO),2009,21753
+298,Peru,Wave VIII,PEN,PE10,LIS - Peru 2010,National Household Survey (ENAHO),2010,21496
+819,Peru,Wave VIII,PEN,PE11,LIS - Peru 2011,National Household Survey (ENAHO),2011,24809
+820,Peru,Wave IX,PEN,PE12,LIS - Peru 2012,National Household Survey (ENAHO),2012,25091
+299,Peru,Wave IX,PEN,PE13,LIS - Peru 2013,National Household Survey (ENAHO),2013,30453
+821,Peru,Wave IX,PEN,PE14,LIS - Peru 2014,National Household Survey (ENAHO),2014,30848
+822,Peru,Wave X,PEN,PE15,LIS - Peru 2015,National Household Survey (ENAHO),2015,32188
+464,Peru,Wave X,PEN,PE16,LIS - Peru 2016,National Household Survey (ENAHO),2016,35785
+823,Peru,Wave X,PEN,PE17,LIS - Peru 2017,National Household Survey (ENAHO),2017,34584
+824,Peru,Wave XI,PEN,PE18,LIS - Peru 2018,National Household Survey (ENAHO),2018,37462
+825,Peru,Wave XI,PEN,PE19,LIS - Peru 2019,National Household Survey (ENAHO),2019,34565
+1055,Peru,Wave XII,PEN,PE21,LIS - Peru 2021,National Household Survey (ENAHO),2021,34245
+1298,Philippines,Wave II,PHP,PH85,LIS - Philippines 1985,Family Income and Expenditure Survey (FIES),1985,16971
+1299,Philippines,Wave III,PHP,PH88,LIS - Philippines 1988,Family Income and Expenditure Survey (FIES),1988,18922
+1300,Philippines,Wave III,PHP,PH91,LIS - Philippines 1991,Family Income and Expenditure Survey (FIES),1991,24789
+1301,Philippines,Wave IV,PHP,PH94,LIS - Philippines 1994,Family Income and Expenditure Survey (FIES),1994,24797
+1302,Philippines,Wave IV,PHP,PH97,LIS - Philippines 1997,Family Income and Expenditure Survey (FIES),1997,39520
+1303,Philippines,Wave V,PHP,PH00,LIS - Philippines 2000,Family Income and Expenditure Survey (FIES),2000,39615
+1304,Philippines,Wave VI,PHP,PH03,LIS - Philippines 2003,Family Income and Expenditure Survey (FIES),2003,42094
+1305,Philippines,Wave VII,PHP,PH06,LIS - Philippines 2006,Family Income and Expenditure Survey (FIES),2006,38483
+1306,Philippines,Wave VIII,PHP,PH09,LIS - Philippines 2009,Family Income and Expenditure Survey (FIES),2009,38400
+1311,Philippines,Wave IX,PHP,PH12,LIS - Philippines 2012,Family Income and Expenditure Survey (FIES),2012,40171
+1307,Philippines,Wave X,PHP,PH15,LIS - Philippines 2015,Family Income and Expenditure Survey (FIES),2015,41544
+1308,Philippines,Wave XI,PHP,PH18,LIS - Philippines 2018,Family Income and Expenditure Survey (FIES),2018,147717
+1309,Philippines,Wave XII,PHP,PH21,LIS - Philippines 2021,Family Income and Expenditure Survey (FIES),2021,165029
+1310,Philippines,Wave XII,PHP,PH23,LIS - Philippines 2023,Family Income and Expenditure Survey (FIES),2023,163268
+14,Poland,Wave II,PLN,PL86,LIS - Poland 1986,Household Budget Survey,1986,10646
+57,Poland,Wave III,PLN,PL92,LIS - Poland 1992,Household Budget Survey,1992,6602
+76,Poland,Wave IV,PLN,PL95,LIS - Poland 1995,Household Budget Survey,1995,32009
+105,Poland,Wave V,PLN,PL99,LIS - Poland 1999,Household Budget Survey,1999,31428
+195,Poland,Wave VI,PLN,PL04,LIS - Poland 2004,Household Budget Survey,2004,32214
+759,Poland,Wave VI,PLN,PL05,LIS - Poland 2005,Household Budget Survey,2005,34767
+760,Poland,Wave VII,PLN,PL06,LIS - Poland 2006,Household Budget Survey,2006,37508
+268,Poland,Wave VII,PLN,PL07,LIS - Poland 2007,Household Budget Survey,2007,37366
+761,Poland,Wave VII,PLN,PL08,LIS - Poland 2008,Household Budget Survey,2008,37358
+762,Poland,Wave VIII,PLN,PL09,LIS - Poland 2009,Household Budget Survey,2009,37302
+269,Poland,Wave VIII,PLN,PL10,LIS - Poland 2010,Household Budget Survey,2010,37412
+763,Poland,Wave VIII,PLN,PL11,LIS - Poland 2011,Household Budget Survey,2011,37375
+764,Poland,Wave IX,PLN,PL12,LIS - Poland 2012,Household Budget Survey,2012,37427
+319,Poland,Wave IX,PLN,PL13,LIS - Poland 2013,Household Budget Survey,2013,37181
+765,Poland,Wave IX,PLN,PL14,LIS - Poland 2014,Household Budget Survey,2014,37215
+766,Poland,Wave X,PLN,PL15,LIS - Poland 2015,Household Budget Survey,2015,37148
+420,Poland,Wave X,PLN,PL16,LIS - Poland 2016,Household Budget Survey,2016,36886
+767,Poland,Wave X,PLN,PL17,LIS - Poland 2017,Household Budget Survey,2017,36655
+768,Poland,Wave XI,PLN,PL18,LIS - Poland 2018,Household Budget Survey,2018,36166
+769,Poland,Wave XI,PLN,PL19,LIS - Poland 2019,Household Budget Survey,2019,35923
+770,Poland,Wave XI,PLN,PL20,LIS - Poland 2020,Household Budget Survey,2020,33529
+1229,Poland,Wave XII,PLN,PL21,LIS - Poland 2021,Household Budget Survey,2021,30867
+1230,Poland,Wave XII,PLN,PL22,LIS - Poland 2022,Household Budget Survey,2022,28383
+1231,Poland,Wave XII,PLN,PL23,LIS - Poland 2023,Household Budget Survey,2023,28089
+117,Romania,Wave IV,RON,RO95,LIS - Romania 1995,Integrated Household Survey (IHS),1995,31571
+118,Romania,Wave IV,RON,RO97,LIS - Romania 1997,Integrated Household Survey (IHS),1997,32187
+986,Romania,Wave VII,RON,RO06,LIS - Romania 2006,Quality of Life Survey (ACAV) on which is based Survey on Income and Living Conditions (SILC),2006,8031
+987,Romania,Wave VII,RON,RO07,LIS - Romania 2007,Quality of Life Survey (ACAV) on which is based Survey on Income and Living Conditions (SILC),2007,7805
+988,Romania,Wave VII,RON,RO08,LIS - Romania 2008,Quality of Life Survey (ACAV) on which is based Survey on Income and Living Conditions (SILC),2008,7745
+989,Romania,Wave VIII,RON,RO09,LIS - Romania 2009,Quality of Life Survey (ACAV) on which is based Survey on Income and Living Conditions (SILC),2009,7718
+990,Romania,Wave VIII,RON,RO10,LIS - Romania 2010,Quality of Life Survey (ACAV) on which is based Survey on Income and Living Conditions (SILC),2010,7675
+991,Romania,Wave VIII,RON,RO11,LIS - Romania 2011,Quality of Life Survey (ACAV) on which is based Survey on Income and Living Conditions (SILC),2011,7598
+992,Romania,Wave IX,RON,RO12,LIS - Romania 2012,Quality of Life Survey (ACAV) on which is based Survey on Income and Living Conditions (SILC),2012,7560
+993,Romania,Wave IX,RON,RO13,LIS - Romania 2013,Quality of Life Survey (ACAV) on which is based Survey on Income and Living Conditions (SILC),2013,7510
+994,Romania,Wave IX,RON,RO14,LIS - Romania 2014,Quality of Life Survey (ACAV) on which is based Survey on Income and Living Conditions (SILC),2014,7415
+995,Romania,Wave X,RON,RO15,LIS - Romania 2015,Quality of Life Survey (ACAV) on which is based Survey on Income and Living Conditions (SILC),2015,7406
+996,Romania,Wave X,RON,RO16,LIS - Romania 2016,Quality of Life Survey (ACAV) on which is based Survey on Income and Living Conditions (SILC),2016,7366
+997,Romania,Wave X,RON,RO17,LIS - Romania 2017,Quality of Life Survey (ACAV) on which is based Survey on Income and Living Conditions (SILC),2017,7278
+998,Romania,Wave XI,RON,RO18,LIS - Romania 2018,Quality of Life Survey (ACAV) on which is based Survey on Income and Living Conditions (SILC),2018,7282
+999,Romania,Wave XI,RON,RO19,LIS - Romania 2019,Quality of Life Survey (ACAV) on which is based Survey on Income and Living Conditions (SILC),2019,7356
+1000,Romania,Wave XI,RON,RO20,LIS - Romania 2020,Quality of Life Survey (ACAV) on which is based Survey on Income and Living Conditions (SILC),2020,7266
+1058,Romania,Wave XII,RON,RO21,LIS - Romania 2021,Quality of Life Survey (ACAV) on which is based Survey on Income and Living Conditions (SILC),2021,7296
+120,Russia,Wave V,RUB,RU00,LIS - Russia 2000,Russia Longitudinal Monitoring Survey (RLMS),2000,3319
+248,Russia,Wave VI,RUB,RU04,LIS - Russia 2004,Russia Longitudinal Monitoring Survey (RLMS),2004,3394
+249,Russia,Wave VII,RUB,RU07,LIS - Russia 2007,Russia Longitudinal Monitoring Survey (RLMS),2007,3933
+250,Russia,Wave VIII,RUB,RU10,LIS - Russia 2010,Russia Longitudinal Monitoring Survey (RLMS),2010,6323
+438,Russia,Wave VIII,RUB,RU11,LIS - Russia 2011,Survey of the Population Income and participation in Social programs (PIS),2011,9990
+314,Russia,Wave IX,RUB,RU13,LIS - Russia 2013,Survey of the Population Income and participation in Social programs (PIS),2013,45000
+437,Russia,Wave IX,RUB,RU14,LIS - Russia 2014,Survey of the Population Income and participation in Social programs (PIS),2014,45000
+436,Russia,Wave X,RUB,RU15,LIS - Russia 2015,Survey of the Population Income and participation in Social programs (PIS),2015,60000
+422,Russia,Wave X,RUB,RU16,LIS - Russia 2016,Survey of the Population Income and participation in Social programs (PIS),2016,160008
+507,Russia,Wave X,RUB,RU17,LIS - Russia 2017,Survey of the Population Income and participation in Social programs (PIS),2017,60000
+654,Russia,Wave XI,RUB,RU18,LIS - Russia 2018,Survey of the Population Income and participation in Social programs (PIS),2018,60000
+748,Russia,Wave XI,RUB,RU19,LIS - Russia 2019,Survey of the Population Income and participation in Social programs (PIS),2019,60000
+1061,Russia,Wave XI,RUB,RU20,LIS - Russia 2020,Survey of the Population Income and participation in Social programs (PIS),2020,60000
+1062,Russia,Wave XII,RUB,RU21,LIS - Russia 2021,Survey of the Population Income and participation in Social programs (PIS),2021,160008
+1145,Russia,Wave XII,RUB,RU22,LIS - Russia 2022,Survey of the Population Income and participation in Social programs (PIS),2022,60000
+302,Serbia,Wave VII,RSD,RS06,LIS - Serbia 2006,Household Budget Survey (HBS),2006,4560
+1099,Serbia,Wave VII,RSD,RS07,LIS - Serbia 2007,Household Budget Survey (HBS),2007,4608
+1100,Serbia,Wave VII,RSD,RS08,LIS - Serbia 2008,Household Budget Survey (HBS),2008,4621
+1101,Serbia,Wave VIII,RSD,RS09,LIS - Serbia 2009,Household Budget Survey (HBS),2009,4592
+303,Serbia,Wave VIII,RSD,RS10,LIS - Serbia 2010,Household Budget Survey (HBS),2010,4585
+1102,Serbia,Wave VIII,RSD,RS11,LIS - Serbia 2011,Household Budget Survey (HBS),2011,4592
+1103,Serbia,Wave IX,RSD,RS12,LIS - Serbia 2012,Household Budget Survey (HBS),2012,4546
+307,Serbia,Wave IX,RSD,RS13,LIS - Serbia 2013,Household Budget Survey (HBS),2013,4517
+1104,Serbia,Wave IX,RSD,RS14,LIS - Serbia 2014,Household Budget Survey (HBS),2014,6071
+1105,Serbia,Wave X,RSD,RS15,LIS - Serbia 2015,Household Budget Survey (HBS),2015,6531
+423,Serbia,Wave X,RSD,RS16,LIS - Serbia 2016,Household Budget Survey (HBS),2016,6457
+1075,Serbia,Wave X,RSD,RS17,LIS - Serbia 2017,Household Budget Survey (HBS),2017,6403
+1076,Serbia,Wave XI,RSD,RS18,LIS - Serbia 2018,Household Budget Survey (HBS),2018,6296
+1077,Serbia,Wave XI,RSD,RS19,LIS - Serbia 2019,Household Budget Survey (HBS),2019,6354
+1078,Serbia,Wave XII,RSD,RS21,LIS - Serbia 2021,Household Budget Survey (HBS),2021,6108
+1079,Serbia,Wave XII,RSD,RS22,LIS - Serbia 2022,Household Budget Survey (HBS),2022,5927
+60,Slovakia,Wave III,EUR,SK92,LIS - Slovakia 1992,Microcensus,1992,15990
+115,Slovakia,Wave IV,EUR,SK96,LIS - Slovakia 1996,Microcensus,1996,16336
+211,Slovakia,Wave VI,EUR,SK04,LIS - Slovakia 2004,Survey on Income and Living Conditions (SILC),2004,5147
+236,Slovakia,Wave VII,EUR,SK07,LIS - Slovakia 2007,Survey on Income and Living Conditions (SILC),2007,5450
+251,Slovakia,Wave VIII,EUR,SK10,LIS - Slovakia 2010,Survey on Income and Living Conditions (SILC),2010,5200
+349,Slovakia,Wave IX,EUR,SK13,LIS - Slovakia 2013,Survey on Income and Living Conditions (SILC),2013,5490
+638,Slovakia,Wave IX,EUR,SK14,LIS - Slovakia 2014,Survey on Income and Living Conditions (SILC),2014,5637
+639,Slovakia,Wave X,EUR,SK15,LIS - Slovakia 2015,Survey on Income and Living Conditions (SILC),2015,5738
+640,Slovakia,Wave X,EUR,SK16,LIS - Slovakia 2016,Survey on Income and Living Conditions (SILC),2016,5602
+641,Slovakia,Wave X,EUR,SK17,LIS - Slovakia 2017,Survey on Income and Living Conditions (SILC),2017,5662
+642,Slovakia,Wave XI,EUR,SK18,LIS - Slovakia 2018,Survey on Income and Living Conditions (SILC),2018,5591
+109,Slovenia,Wave IV,EUR,SI97,LIS - Slovenia 1997,Household Budget Survey (HBS),1997,2577
+110,Slovenia,Wave V,EUR,SI99,LIS - Slovenia 1999,Household Budget Survey (HBS),1999,3859
+212,Slovenia,Wave VI,EUR,SI04,LIS - Slovenia 2004,Household Budget Survey (HBS),2004,3725
+260,Slovenia,Wave VII,EUR,SI07,LIS - Slovenia 2007,Household Budget Survey (HBS),2007,3697
+261,Slovenia,Wave VIII,EUR,SI10,LIS - Slovenia 2010,Household Budget Survey (HBS),2010,3924
+338,Slovenia,Wave IX,EUR,SI12,LIS - Slovenia 2012,Household Budget Survey (HBS),2012,3663
+458,Slovenia,Wave X,EUR,SI15,LIS - Slovenia 2015,Household Budget Survey (HBS),2015,3750
+222,South Africa,Wave VII,ZAR,ZA08,LIS - South Africa 2008,National Income Dynamics Study (NIDS),2008,7296
+232,South Africa,Wave VIII,ZAR,ZA10,LIS - South Africa 2010,National Income Dynamics Study (NIDS),2010,6786
+308,South Africa,Wave IX,ZAR,ZA12,LIS - South Africa 2012,National Income Dynamics Study (NIDS),2012,8040
+347,South Africa,Wave X,ZAR,ZA15,LIS - South Africa 2015,National Income Dynamics Study (NIDS),2015,9616
+508,South Africa,Wave X,ZAR,ZA17,LIS - South Africa 2017,National Income Dynamics Study (NIDS),2017,10841
+1479,South Africa,Wave XII,ZAR,ZA23,LIS - South Africa 2023,Income and Expenditure Survey (IES),2023,19940
+192,South Korea,Wave VII,KRW,KR06,LIS - South Korea 2006,Household Income and Expenditure Survey (HIES) and Farm Household Income and Expenditure Survey (FHES),2006,15532
+353,South Korea,Wave VII,KRW,KR08,LIS - South Korea 2008,Household Income and Expenditure Survey (HIES) and Farm Household Income and Expenditure Survey (FHES),2008,13655
+354,South Korea,Wave VIII,KRW,KR10,LIS - South Korea 2010,Household Income and Expenditure Survey (HIES) and Farm Household Income and Expenditure Survey (FHES),2010,13317
+355,South Korea,Wave IX,KRW,KR12,LIS - South Korea 2012,Household Income and Expenditure Survey (HIES) and Farm Household Income and Expenditure Survey (FHES),2012,13075
+577,South Korea,Wave IX,KRW,KR14,LIS - South Korea 2014,Household Income and Expenditure Survey (HIES) and Farm Household Income and Expenditure Survey (FHES),2014,12377
+578,South Korea,Wave X,KRW,KR16,LIS - South Korea 2016,The Survey of Household Finances and Living Conditions (SFLC),2016,18497
+1040,South Korea,Wave X,KRW,KR17,LIS - South Korea 2017,The Survey of Household Finances and Living Conditions (SFLC),2017,18640
+1041,South Korea,Wave XI,KRW,KR18,LIS - South Korea 2018,The Survey of Household Finances and Living Conditions (SFLC),2018,18406
+1042,South Korea,Wave XI,KRW,KR19,LIS - South Korea 2019,The Survey of Household Finances and Living Conditions (SFLC),2019,18064
+1043,South Korea,Wave XI,KRW,KR20,LIS - South Korea 2020,The Survey of Household Finances and Living Conditions (SFLC),2020,18187
+1044,South Korea,Wave XII,KRW,KR21,LIS - South Korea 2021,The Survey of Household Finances and Living Conditions (SFLC),2021,17954
+68,Spain,Wave I,EUR,ES80,LIS - Spain 1980,Household Budget Survey (HBS),1980,23972
+280,Spain,Wave II,EUR,ES85,LIS - Spain 1985,Household Budget Continuous Survey (HBCS),1985,3165
+69,Spain,Wave III,EUR,ES90,LIS - Spain 1990,Household Budget Survey (HBS),1990,21153
+902,Spain,Wave IV,EUR,ES93,LIS - Spain 1993,European Community Household Panel (ECHP),1993,7206
+903,Spain,Wave IV,EUR,ES94,LIS - Spain 1994,European Community Household Panel (ECHP),1994,6522
+141,Spain,Wave IV,EUR,ES95,LIS - Spain 1995,European Community Household Panel (ECHP),1995,6267
+904,Spain,Wave IV,EUR,ES96,LIS - Spain 1996,European Community Household Panel (ECHP),1996,5794
+905,Spain,Wave IV,EUR,ES97,LIS - Spain 1997,European Community Household Panel (ECHP),1997,5485
+906,Spain,Wave V,EUR,ES98,LIS - Spain 1998,European Community Household Panel (ECHP),1998,5418
+907,Spain,Wave V,EUR,ES99,LIS - Spain 1999,European Community Household Panel (ECHP),1999,5132
+142,Spain,Wave V,EUR,ES00,LIS - Spain 2000,European Community Household Panel (ECHP),2000,4966
+200,Spain,Wave VI,EUR,ES04,LIS - Spain 2004,Survey on Income and Living Conditions (SILC),2004,12996
+797,Spain,Wave VI,EUR,ES05,LIS - Spain 2005,Survey on Income and Living Conditions (SILC),2005,12205
+798,Spain,Wave VII,EUR,ES06,LIS - Spain 2006,Survey on Income and Living Conditions (SILC),2006,12329
+234,Spain,Wave VII,EUR,ES07,LIS - Spain 2007,Survey on Income and Living Conditions (SILC),2007,13014
+799,Spain,Wave VII,EUR,ES08,LIS - Spain 2008,Survey on Income and Living Conditions (SILC),2008,13360
+800,Spain,Wave VIII,EUR,ES09,LIS - Spain 2009,Survey on Income and Living Conditions (SILC),2009,13597
+237,Spain,Wave VIII,EUR,ES10,LIS - Spain 2010,Survey on Income and Living Conditions (SILC),2010,13109
+801,Spain,Wave VIII,EUR,ES11,LIS - Spain 2011,Survey on Income and Living Conditions (SILC),2011,12714
+802,Spain,Wave IX,EUR,ES12,LIS - Spain 2012,Survey on Income and Living Conditions (SILC),2012,12139
+331,Spain,Wave IX,EUR,ES13,LIS - Spain 2013,Survey on Income and Living Conditions (SILC),2013,11965
+803,Spain,Wave IX,EUR,ES14,LIS - Spain 2014,Survey on Income and Living Conditions (SILC),2014,12367
+804,Spain,Wave X,EUR,ES15,LIS - Spain 2015,Survey on Income and Living Conditions (SILC),2015,14240
+447,Spain,Wave X,EUR,ES16,LIS - Spain 2016,Survey on Income and Living Conditions (SILC),2016,13740
+805,Spain,Wave X,EUR,ES17,LIS - Spain 2017,Survey on Income and Living Conditions (SILC),2017,13368
+806,Spain,Wave XI,EUR,ES18,LIS - Spain 2018,Survey on Income and Living Conditions (SILC),2018,15887
+807,Spain,Wave XI,EUR,ES19,LIS - Spain 2019,Survey on Income and Living Conditions (SILC),2019,15043
+1138,Spain,Wave XI,EUR,ES20,LIS - Spain 2020,Survey on Income and Living Conditions (SILC),2020,21007
+1139,Spain,Wave XII,EUR,ES21,LIS - Spain 2021,Survey on Income and Living Conditions (SILC),2021,24313
+1195,Spain,Wave XII,EUR,ES22,LIS - Spain 2022,Survey on Income and Living Conditions (SILC),2022,27227
+38,Sweden,Historical Wave,SEK,SE75,LIS - Sweden 1975,Household Income Survey (HINK/HEK),1975,10306
+7,Sweden,Wave I,SEK,SE81,LIS - Sweden 1981,Household Income Survey (HINK/HEK),1981,9625
+925,Sweden,Wave II,SEK,SE84,LIS - Sweden 1984,Household Income Survey (HINK/HEK),1984,9526
+926,Sweden,Wave II,SEK,SE85,LIS - Sweden 1985,Household Income Survey (HINK/HEK),1985,9508
+927,Sweden,Wave II,SEK,SE86,LIS - Sweden 1986,Household Income Survey (HINK/HEK),1986,9450
+22,Sweden,Wave II,SEK,SE87,LIS - Sweden 1987,Household Income Survey (HINK/HEK),1987,9530
+928,Sweden,Wave III,SEK,SE88,LIS - Sweden 1988,Household Income Survey (HINK/HEK),1988,9678
+929,Sweden,Wave III,SEK,SE89,LIS - Sweden 1989,Household Income Survey (HINK/HEK),1989,10509
+930,Sweden,Wave III,SEK,SE90,LIS - Sweden 1990,Household Income Survey (HINK/HEK),1990,9626
+931,Sweden,Wave III,SEK,SE91,LIS - Sweden 1991,Household Income Survey (HINK/HEK),1991,9499
+59,Sweden,Wave III,SEK,SE92,LIS - Sweden 1992,Household Income Survey (HINK/HEK),1992,12484
+932,Sweden,Wave IV,SEK,SE93,LIS - Sweden 1993,Household Income Survey (HINK/HEK),1993,13375
+933,Sweden,Wave IV,SEK,SE94,LIS - Sweden 1994,Household Income Survey (HINK/HEK),1994,12405
+86,Sweden,Wave IV,SEK,SE95,LIS - Sweden 1995,Household Income Survey (HINK/HEK),1995,16260
+934,Sweden,Wave IV,SEK,SE96,LIS - Sweden 1996,Household Income Survey (HINK/HEK),1996,12577
+935,Sweden,Wave IV,SEK,SE97,LIS - Sweden 1997,Household Income Survey (HINK/HEK),1997,18807
+936,Sweden,Wave V,SEK,SE98,LIS - Sweden 1998,Household Income Survey (HINK/HEK),1998,13209
+937,Sweden,Wave V,SEK,SE99,LIS - Sweden 1999,Household Income Survey (HINK/HEK),1999,16699
+122,Sweden,Wave V,SEK,SE00,LIS - Sweden 2000,Household Income Survey (HINK/HEK),2000,14599
+938,Sweden,Wave V,SEK,SE01,LIS - Sweden 2001,Household Income Survey (HINK/HEK),2001,14685
+939,Sweden,Wave V,SEK,SE02,LIS - Sweden 2002,Household Income Survey (HINK/HEK),2002,18059
+940,Sweden,Wave VI,SEK,SE03,LIS - Sweden 2003,Household Income Survey (HINK/HEK),2003,17174
+941,Sweden,Wave VI,SEK,SE04,LIS - Sweden 2004,Household Income Survey (HINK/HEK),2004,17090
+190,Sweden,Wave VI,SEK,SE05,LIS - Sweden 2005,Household Income Survey (HINK/HEK),2005,16268
+942,Sweden,Wave VII,SEK,SE06,LIS - Sweden 2006,Household Income Survey (HINK/HEK),2006,16211
+943,Sweden,Wave VII,SEK,SE07,LIS - Sweden 2007,Household Income Survey (HINK/HEK),2007,16215
+944,Sweden,Wave VII,SEK,SE08,LIS - Sweden 2008,Household Income Survey (HINK/HEK),2008,16197
+945,Sweden,Wave VIII,SEK,SE09,LIS - Sweden 2009,Household Income Survey (HINK/HEK),2009,16228
+946,Sweden,Wave VIII,SEK,SE10,LIS - Sweden 2010,Household Income Survey (HINK/HEK),2010,16310
+947,Sweden,Wave VIII,SEK,SE11,LIS - Sweden 2011,Household Income Survey (HINK/HEK),2011,16287
+948,Sweden,Wave IX,SEK,SE12,LIS - Sweden 2012,Household Income Survey (HINK/HEK),2012,16319
+949,Sweden,Wave IX,SEK,SE13,LIS - Sweden 2013,Swedish Living Conditions Survey (ULF/SILC) / Income and Tax Register (IoT),2013,5800
+950,Sweden,Wave IX,SEK,SE14,LIS - Sweden 2014,Swedish Living Conditions Survey (ULF/SILC) / Income and Tax Register (IoT),2014,5859
+951,Sweden,Wave X,SEK,SE15,LIS - Sweden 2015,Swedish Living Conditions Survey (ULF/SILC) / Income and Tax Register (IoT),2015,5787
+952,Sweden,Wave X,SEK,SE16,LIS - Sweden 2016,Swedish Living Conditions Survey (ULF/SILC) / Income and Tax Register (IoT),2016,5928
+953,Sweden,Wave X,SEK,SE17,LIS - Sweden 2017,Swedish Living Conditions Survey (ULF/SILC) / Income and Tax Register (IoT),2017,5831
+954,Sweden,Wave XI,SEK,SE18,LIS - Sweden 2018,Swedish Living Conditions Survey (ULF/SILC) / Income and Tax Register (IoT),2018,5621
+955,Sweden,Wave XI,SEK,SE19,LIS - Sweden 2019,Swedish Living Conditions Survey (ULF/SILC) / Income and Tax Register (IoT),2019,5781
+956,Sweden,Wave XI,SEK,SE20,LIS - Sweden 2020,Swedish Living Conditions Survey (ULF/SILC) / Income and Tax Register (IoT),2020,8889
+1009,Sweden,Wave XII,SEK,SE21,LIS - Sweden 2021,Swedish Living Conditions Survey (ULF/SILC) / Income and Tax Register (IoT),2021,8601
+1324,Sweden,Wave XII,SEK,SE22,LIS - Sweden 2022,Swedish Living Conditions Survey (ULF/SILC) / Income and Tax Register (IoT),2022,9194
+1325,Sweden,Wave XII,SEK,SE23,LIS - Sweden 2023,Swedish Living Conditions Survey (ULF/SILC) / Income and Tax Register (IoT),2023,9764
+8,Switzerland,Wave I,CHF,CH82,LIS - Switzerland 1982,Swiss Income and Wealth Survey,1982,7036
+88,Switzerland,Wave III,CHF,CH92,LIS - Switzerland 1992,National Poverty Study,1992,6301
+145,Switzerland,Wave V,CHF,CH00,LIS - Switzerland 2000,Income and Expenditure Survey (ERC/EVE),2000,3642
+1315,Switzerland,Wave V,CHF,CH01,LIS - Switzerland 2001,Income and Expenditure Survey (ERC/EVE),2001,3740
+143,Switzerland,Wave V,CHF,CH02,LIS - Switzerland 2002,Income and Expenditure Survey (ERC/EVE),2002,3726
+1316,Switzerland,Wave VI,CHF,CH03,LIS - Switzerland 2003,Income and Expenditure Survey (ERC/EVE),2003,3475
+208,Switzerland,Wave VI,CHF,CH04,LIS - Switzerland 2004,Income and Expenditure Survey (ERC/EVE),2004,3270
+1317,Switzerland,Wave VI,CHF,CH05,LIS - Switzerland 2005,Income and Expenditure Survey (ERC/EVE),2005,3087
+567,Switzerland,Wave VII,CHF,CH06,LIS - Switzerland 2006,Statistics on Income and Living Conditions (SILC),2006,6612
+360,Switzerland,Wave VII,CHF,CH07,LIS - Switzerland 2007,Statistics on Income and Living Conditions (SILC),2007,6778
+568,Switzerland,Wave VII,CHF,CH08,LIS - Switzerland 2008,Statistics on Income and Living Conditions (SILC),2008,7372
+569,Switzerland,Wave VIII,CHF,CH09,LIS - Switzerland 2009,Statistics on Income and Living Conditions (SILC),2009,7513
+361,Switzerland,Wave VIII,CHF,CH10,LIS - Switzerland 2010,Statistics on Income and Living Conditions (SILC),2010,7502
+570,Switzerland,Wave VIII,CHF,CH11,LIS - Switzerland 2011,Statistics on Income and Living Conditions (SILC),2011,7529
+571,Switzerland,Wave IX,CHF,CH12,LIS - Switzerland 2012,Statistics on Income and Living Conditions (SILC),2012,7341
+362,Switzerland,Wave IX,CHF,CH13,LIS - Switzerland 2013,Statistics on Income and Living Conditions (SILC),2013,6792
+572,Switzerland,Wave IX,CHF,CH14,LIS - Switzerland 2014,Statistics on Income and Living Conditions (SILC),2014,7468
+573,Switzerland,Wave X,CHF,CH15,LIS - Switzerland 2015,Statistics on Income and Living Conditions (SILC),2015,7762
+574,Switzerland,Wave X,CHF,CH16,LIS - Switzerland 2016,Statistics on Income and Living Conditions (SILC),2016,8122
+575,Switzerland,Wave X,CHF,CH17,LIS - Switzerland 2017,Statistics on Income and Living Conditions (SILC),2017,6680
+723,Switzerland,Wave XI,CHF,CH18,LIS - Switzerland 2018,Statistics on Income and Living Conditions (SILC),2018,7341
+1053,Switzerland,Wave XI,CHF,CH19,LIS - Switzerland 2019,Statistics on Income and Living Conditions (SILC),2019,8156
+1237,Switzerland,Wave XI,CHF,CH20,LIS - Switzerland 2020,Statistics on Income and Living Conditions (SILC),2020,8605
+1238,Switzerland,Wave XII,CHF,CH21,LIS - Switzerland 2021,Statistics on Income and Living Conditions (SILC),2021,8900
+1239,Switzerland,Wave XII,CHF,CH22,LIS - Switzerland 2022,Statistics on Income and Living Conditions (SILC),2022,8829
+46,Taiwan,Wave I,TWD,TW81,LIS - Taiwan 1981,Family Income Distribution and Expenditure Survey,1981,15286
+47,Taiwan,Wave II,TWD,TW86,LIS - Taiwan 1986,Family Income Distribution and Expenditure Survey,1986,16434
+48,Taiwan,Wave III,TWD,TW91,LIS - Taiwan 1991,Family Income Distribution and Expenditure Survey,1991,16434
+67,Taiwan,Wave IV,TWD,TW95,LIS - Taiwan 1995,Family Income Distribution and Expenditure Survey,1995,14706
+133,Taiwan,Wave IV,TWD,TW97,LIS - Taiwan 1997,Family Income Distribution and Expenditure Survey,1997,13701
+132,Taiwan,Wave V,TWD,TW00,LIS - Taiwan 2000,Family Income Distribution and Expenditure Survey,2000,13801
+189,Taiwan,Wave VI,TWD,TW05,LIS - Taiwan 2005,Family Income Distribution and Expenditure Survey,2005,13681
+281,Taiwan,Wave VII,TWD,TW07,LIS - Taiwan 2007,Family Income Distribution and Expenditure Survey,2007,13776
+282,Taiwan,Wave VIII,TWD,TW10,LIS - Taiwan 2010,Family Income Distribution and Expenditure Survey,2010,14853
+316,Taiwan,Wave IX,TWD,TW13,LIS - Taiwan 2013,Family Income Distribution and Expenditure Survey,2013,15858
+414,Taiwan,Wave X,TWD,TW16,LIS - Taiwan 2016,Family Income Distribution and Expenditure Survey,2016,16528
+961,Taiwan,Wave X,TWD,TW17,LIS - Taiwan 2017,Family Income Distribution and Expenditure Survey,2017,16528
+962,Taiwan,Wave XI,TWD,TW18,LIS - Taiwan 2018,Family Income Distribution and Expenditure Survey,2018,16528
+963,Taiwan,Wave XI,TWD,TW19,LIS - Taiwan 2019,Family Income Distribution and Expenditure Survey,2019,16528
+1010,Taiwan,Wave XI,TWD,TW20,LIS - Taiwan 2020,Family Income Distribution and Expenditure Survey,2020,16528
+1011,Taiwan,Wave XII,TWD,TW21,LIS - Taiwan 2021,Family Income Distribution and Expenditure Survey,2021,16528
+900,United Kingdom,Historical Wave,GBP,UK68,LIS - United Kingdom 1968,Family Expenditure Survey (FES),1968,7183
+23,United Kingdom,Historical Wave,GBP,UK69,LIS - United Kingdom 1969,Family Expenditure Survey (FES),1969,7008
+899,United Kingdom,Historical Wave,GBP,UK70,LIS - United Kingdom 1970,Family Expenditure Survey (FES),1970,6391
+898,United Kingdom,Historical Wave,GBP,UK71,LIS - United Kingdom 1971,Family Expenditure Survey (FES),1971,7239
+897,United Kingdom,Historical Wave,GBP,UK72,LIS - United Kingdom 1972,Family Expenditure Survey (FES),1972,7017
+896,United Kingdom,Historical Wave,GBP,UK73,LIS - United Kingdom 1973,Family Expenditure Survey (FES),1973,7124
+28,United Kingdom,Historical Wave,GBP,UK74,LIS - United Kingdom 1974,Family Expenditure Survey (FES),1974,6695
+895,United Kingdom,Historical Wave,GBP,UK75,LIS - United Kingdom 1975,Family Expenditure Survey (FES),1975,7203
+894,United Kingdom,Historical Wave,GBP,UK76,LIS - United Kingdom 1976,Family Expenditure Survey (FES),1976,7203
+893,United Kingdom,Historical Wave,GBP,UK77,LIS - United Kingdom 1977,Family Expenditure Survey (FES),1977,7196
+892,United Kingdom,Wave I,GBP,UK78,LIS - United Kingdom 1978,Family Expenditure Survey (FES),1978,7001
+3,United Kingdom,Wave I,GBP,UK79,LIS - United Kingdom 1979,Family Expenditure Survey (FES),1979,6776
+891,United Kingdom,Wave I,GBP,UK80,LIS - United Kingdom 1980,Family Expenditure Survey (FES),1980,6944
+890,United Kingdom,Wave I,GBP,UK81,LIS - United Kingdom 1981,Family Expenditure Survey (FES),1981,7524
+889,United Kingdom,Wave I,GBP,UK82,LIS - United Kingdom 1982,Family Expenditure Survey (FES),1982,6973
+888,United Kingdom,Wave II,GBP,UK83,LIS - United Kingdom 1983,Family Expenditure Survey (FES),1983,6973
+887,United Kingdom,Wave II,GBP,UK84,LIS - United Kingdom 1984,Family Expenditure Survey (FES),1984,7081
+886,United Kingdom,Wave II,GBP,UK85,LIS - United Kingdom 1985,Family Expenditure Survey (FES),1985,7012
+25,United Kingdom,Wave II,GBP,UK86,LIS - United Kingdom 1986,Family Expenditure Survey (FES),1986,7178
+885,United Kingdom,Wave II,GBP,UK87,LIS - United Kingdom 1987,Family Expenditure Survey (FES),1987,7396
+884,United Kingdom,Wave III,GBP,UK88,LIS - United Kingdom 1988,Family Expenditure Survey (FES),1988,7265
+883,United Kingdom,Wave III,GBP,UK89,LIS - United Kingdom 1989,Family Expenditure Survey (FES),1989,7410
+882,United Kingdom,Wave III,GBP,UK90,LIS - United Kingdom 1990,Family Expenditure Survey (FES),1990,7046
+73,United Kingdom,Wave III,GBP,UK91,LIS - United Kingdom 1991,Family Expenditure Survey (FES),1991,7056
+881,United Kingdom,Wave III,GBP,UK92,LIS - United Kingdom 1992,Family Expenditure Survey (FES),1992,7418
+880,United Kingdom,Wave IV,GBP,UK93,LIS - United Kingdom 1993,Family Expenditure Survey (FES),1993,6979
+95,United Kingdom,Wave IV,GBP,UK94,LIS - United Kingdom 1994,Family Resources Survey (FRS),1994,26399
+79,United Kingdom,Wave IV,GBP,UK95,LIS - United Kingdom 1995,Family Resources Survey (FRS),1995,26435
+659,United Kingdom,Wave IV,GBP,UK96,LIS - United Kingdom 1996,Family Resources Survey (FRS),1996,25574
+660,United Kingdom,Wave IV,GBP,UK97,LIS - United Kingdom 1997,Family Resources Survey (FRS),1997,23477
+661,United Kingdom,Wave V,GBP,UK98,LIS - United Kingdom 1998,Family Resources Survey (FRS),1998,22913
+106,United Kingdom,Wave V,GBP,UK99,LIS - United Kingdom 1999,Family Resources Survey (FRS),1999,24988
+606,United Kingdom,Wave V,GBP,UK00,LIS - United Kingdom 2000,Family Resources Survey (FRS),2000,23790
+607,United Kingdom,Wave V,GBP,UK01,LIS - United Kingdom 2001,Family Resources Survey (FRS),2001,25320
+608,United Kingdom,Wave V,GBP,UK02,LIS - United Kingdom 2002,Family Resources Survey (FRS),2002,28710
+609,United Kingdom,Wave VI,GBP,UK03,LIS - United Kingdom 2003,Family Resources Survey (FRS),2003,28860
+191,United Kingdom,Wave VI,GBP,UK04,LIS - United Kingdom 2004,Family Resources Survey (FRS),2004,28041
+610,United Kingdom,Wave VI,GBP,UK05,LIS - United Kingdom 2005,Family Resources Survey (FRS),2005,28029
+611,United Kingdom,Wave VII,GBP,UK06,LIS - United Kingdom 2006,Family Resources Survey (FRS),2006,25792
+238,United Kingdom,Wave VII,GBP,UK07,LIS - United Kingdom 2007,Family Resources Survey (FRS),2007,24977
+612,United Kingdom,Wave VII,GBP,UK08,LIS - United Kingdom 2008,Family Resources Survey (FRS),2008,25088
+613,United Kingdom,Wave VIII,GBP,UK09,LIS - United Kingdom 2009,Family Resources Survey (FRS),2009,25200
+240,United Kingdom,Wave VIII,GBP,UK10,LIS - United Kingdom 2010,Family Resources Survey (FRS),2010,25350
+614,United Kingdom,Wave VIII,GBP,UK11,LIS - United Kingdom 2011,Family Resources Survey (FRS),2011,20759
+615,United Kingdom,Wave IX,GBP,UK12,LIS - United Kingdom 2012,Family Resources Survey (FRS),2012,20196
+327,United Kingdom,Wave IX,GBP,UK13,LIS - United Kingdom 2013,Family Resources Survey (FRS),2013,20137
+616,United Kingdom,Wave IX,GBP,UK14,LIS - United Kingdom 2014,Family Resources Survey (FRS),2014,19535
+617,United Kingdom,Wave X,GBP,UK15,LIS - United Kingdom 2015,Family Resources Survey (FRS),2015,19322
+435,United Kingdom,Wave X,GBP,UK16,LIS - United Kingdom 2016,Family Resources Survey (FRS),2016,19380
+618,United Kingdom,Wave X,GBP,UK17,LIS - United Kingdom 2017,Family Resources Survey (FRS),2017,19105
+619,United Kingdom,Wave XI,GBP,UK18,LIS - United Kingdom 2018,Family Resources Survey (FRS),2018,19169
+846,United Kingdom,Wave XI,GBP,UK19,LIS - United Kingdom 2019,Family Resources Survey (FRS),2019,19210
+847,United Kingdom,Wave XI,GBP,UK20,LIS - United Kingdom 2020,Family Resources Survey (FRS),2020,10007
+1023,United Kingdom,Wave XII,GBP,UK21,LIS - United Kingdom 2021,Family Resources Survey (FRS),2021,16364
+1474,United Kingdom,Wave XII,GBP,UK22,LIS - United Kingdom 2022,Family Resources Survey (FRS),2022,25045
+1475,United Kingdom,Wave XII,GBP,UK23,LIS - United Kingdom 2023,Family Resources Survey (FRS),2023,16754
+1476,United Kingdom,Wave XIII,GBP,UK24,LIS - United Kingdom 2024,Family Resources Survey (FRS),2024,16288
+967,United States,Historical Wave,USD,US63,LIS - United States 1963,Current Population Survey (CPS) - March Supplement,1963,23438
+968,United States,Historical Wave,USD,US64,LIS - United States 1964,Current Population Survey (CPS) - March Supplement,1964,23600
+969,United States,Historical Wave,USD,US65,LIS - United States 1965,Current Population Survey (CPS) - March Supplement,1965,48095
+970,United States,Historical Wave,USD,US66,LIS - United States 1966,Current Population Survey (CPS) - March Supplement,1966,28924
+971,United States,Historical Wave,USD,US67,LIS - United States 1967,Current Population Survey (CPS) - March Supplement,1967,46789
+972,United States,Historical Wave,USD,US68,LIS - United States 1968,Current Population Survey (CPS) - March Supplement,1968,47777
+973,United States,Historical Wave,USD,US69,LIS - United States 1969,Current Population Survey (CPS) - March Supplement,1969,45613
+974,United States,Historical Wave,USD,US70,LIS - United States 1970,Current Population Survey (CPS) - March Supplement,1970,46822
+975,United States,Historical Wave,USD,US71,LIS - United States 1971,Current Population Survey (CPS) - March Supplement,1971,45683
+976,United States,Historical Wave,USD,US72,LIS - United States 1972,Current Population Survey (CPS) - March Supplement,1972,45187
+977,United States,Historical Wave,USD,US73,LIS - United States 1973,Current Population Survey (CPS) - March Supplement,1973,45218
+31,United States,Historical Wave,USD,US74,LIS - United States 1974,Current Population Survey (CPS) - March Supplement,1974,44390
+978,United States,Historical Wave,USD,US75,LIS - United States 1975,Current Population Survey (CPS) - March Supplement,1975,46367
+979,United States,Historical Wave,USD,US76,LIS - United States 1976,Current Population Survey (CPS) - March Supplement,1976,55483
+980,United States,Historical Wave,USD,US77,LIS - United States 1977,Current Population Survey (CPS) - March Supplement,1977,54762
+981,United States,Wave I,USD,US78,LIS - United States 1978,Current Population Survey (CPS) - March Supplement,1978,54941
+6,United States,Wave I,USD,US79,LIS - United States 1979,Current Population Survey (CPS) - March Supplement,1979,65236
+835,United States,Wave I,USD,US80,LIS - United States 1980,Current Population Survey (CPS) - March Supplement,1980,65731
+836,United States,Wave I,USD,US81,LIS - United States 1981,Current Population Survey (CPS) - March Supplement,1981,59276
+837,United States,Wave I,USD,US82,LIS - United States 1982,Current Population Survey (CPS) - March Supplement,1982,59211
+838,United States,Wave II,USD,US83,LIS - United States 1983,Current Population Survey (CPS) - March Supplement,1983,59171
+839,United States,Wave II,USD,US84,LIS - United States 1984,Current Population Survey (CPS) - March Supplement,1984,59799
+840,United States,Wave II,USD,US85,LIS - United States 1985,Current Population Survey (CPS) - March Supplement,1985,58914
+15,United States,Wave II,USD,US86,LIS - United States 1986,Current Population Survey (CPS) - March Supplement,1986,58258
+841,United States,Wave II,USD,US87,LIS - United States 1987,Current Population Survey (CPS) - March Supplement,1987,58975
+842,United States,Wave III,USD,US88,LIS - United States 1988,Current Population Survey (CPS) - March Supplement,1988,55335
+843,United States,Wave III,USD,US89,LIS - United States 1989,Current Population Survey (CPS) - March Supplement,1989,59941
+844,United States,Wave III,USD,US90,LIS - United States 1990,Current Population Survey (CPS) - March Supplement,1990,59929
+45,United States,Wave III,USD,US91,LIS - United States 1991,Current Population Survey (CPS) - March Supplement,1991,59215
+528,United States,Wave III,USD,US92,LIS - United States 1992,Current Population Survey (CPS) - March Supplement,1992,58970
+527,United States,Wave IV,USD,US93,LIS - United States 1993,Current Population Survey (CPS) - March Supplement,1993,57079
+66,United States,Wave IV,USD,US94,LIS - United States 1994,Current Population Survey (CPS) - March Supplement,1994,56941
+526,United States,Wave IV,USD,US95,LIS - United States 1995,Current Population Survey (CPS) - March Supplement,1995,49682
+525,United States,Wave IV,USD,US96,LIS - United States 1996,Current Population Survey (CPS) - March Supplement,1996,50311
+85,United States,Wave IV,USD,US97,LIS - United States 1997,Current Population Survey (CPS) - March Supplement,1997,50348
+524,United States,Wave V,USD,US98,LIS - United States 1998,Current Population Survey (CPS) - March Supplement,1998,50781
+523,United States,Wave V,USD,US99,LIS - United States 1999,Current Population Survey (CPS) - March Supplement,1999,51016
+107,United States,Wave V,USD,US00,LIS - United States 2000,Current Population Survey (CPS) - March Supplement,2000,78054
+522,United States,Wave V,USD,US01,LIS - United States 2001,Current Population Survey (CPS) - March Supplement,2001,78265
+521,United States,Wave V,USD,US02,LIS - United States 2002,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2002,78310
+520,United States,Wave VI,USD,US03,LIS - United States 2003,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2003,77149
+172,United States,Wave VI,USD,US04,LIS - United States 2004,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2004,76447
+519,United States,Wave VI,USD,US05,LIS - United States 2005,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2005,75939
+518,United States,Wave VII,USD,US06,LIS - United States 2006,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2006,75477
+228,United States,Wave VII,USD,US07,LIS - United States 2007,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2007,75872
+517,United States,Wave VII,USD,US08,LIS - United States 2008,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2008,76185
+516,United States,Wave VIII,USD,US09,LIS - United States 2009,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2009,76260
+229,United States,Wave VIII,USD,US10,LIS - United States 2010,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2010,75188
+515,United States,Wave VIII,USD,US11,LIS - United States 2011,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2011,74383
+514,United States,Wave IX,USD,US12,LIS - United States 2012,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2012,74821
+300,United States,Wave IX,USD,US13,LIS - United States 2013,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2013,51498
+513,United States,Wave IX,USD,US14,LIS - United States 2014,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2014,74257
+512,United States,Wave X,USD,US15,LIS - United States 2015,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2015,69484
+393,United States,Wave X,USD,US16,LIS - United States 2016,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2016,69957
+511,United States,Wave X,USD,US17,LIS - United States 2017,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2017,67909
+510,United States,Wave XI,USD,US18,LIS - United States 2018,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2018,68345
+685,United States,Wave XI,USD,US19,LIS - United States 2019,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2019,60460
+834,United States,Wave XI,USD,US20,LIS - United States 2020,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2020,62850
+964,United States,Wave XII,USD,US21,LIS - United States 2021,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2021,59148
+1080,United States,Wave XII,USD,US22,LIS - United States 2022,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2022,56839
+1147,United States,Wave XII,USD,US23,LIS - United States 2023,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2023,56251
+1267,United States,Wave XIII,USD,US24,LIS - United States 2024,Current Population Survey (CPS) - Annual Social and Economic Supplement (ASEC),2024,55762
+201,Uruguay,Wave VI,UYU,UY04,LIS - Uruguay 2004,Continuous Household Survey (ECH),2004,18392
+643,Uruguay,Wave VI,UYU,UY05,LIS - Uruguay 2005,Continuous Household Survey (ECH),2005,18506
+644,Uruguay,Wave VII,UYU,UY06,LIS - Uruguay 2006,Continuous Household Survey (ECH),2006,85313
+304,Uruguay,Wave VII,UYU,UY07,LIS - Uruguay 2007,Continuous Household Survey (ECH),2007,49136
+645,Uruguay,Wave VII,UYU,UY08,LIS - Uruguay 2008,Continuous Household Survey (ECH),2008,50397
+646,Uruguay,Wave VIII,UYU,UY09,LIS - Uruguay 2009,Continuous Household Survey (ECH),2009,46936
+305,Uruguay,Wave VIII,UYU,UY10,LIS - Uruguay 2010,Continuous Household Survey (ECH),2010,46550
+647,Uruguay,Wave VIII,UYU,UY11,LIS - Uruguay 2011,Continuous Household Survey (ECH),2011,46669
+648,Uruguay,Wave IX,UYU,UY12,LIS - Uruguay 2012,Continuous Household Survey (ECH),2012,43839
+306,Uruguay,Wave IX,UYU,UY13,LIS - Uruguay 2013,Continuous Household Survey (ECH),2013,46622
+649,Uruguay,Wave IX,UYU,UY14,LIS - Uruguay 2014,Continuous Household Survey (ECH),2014,48583
+650,Uruguay,Wave X,UYU,UY15,LIS - Uruguay 2015,Continuous Household Survey (ECH),2015,45391
+391,Uruguay,Wave X,UYU,UY16,LIS - Uruguay 2016,Continuous Household Survey (ECH),2016,45158
+651,Uruguay,Wave X,UYU,UY17,LIS - Uruguay 2017,Continuous Household Survey (ECH),2017,45360
+652,Uruguay,Wave XI,UYU,UY18,LIS - Uruguay 2018,Continuous Household Survey (ECH),2018,42282
+653,Uruguay,Wave XI,UYU,UY19,LIS - Uruguay 2019,Continuous Household Survey (ECH),2019,42507
+1002,Uruguay,Wave XII,UYU,UY22,LIS - Uruguay 2022,Continuous Household Survey (ECH),2022,22895
+1235,Uruguay,Wave XII,UYU,UY23,LIS - Uruguay 2023,Continuous Household Survey (ECH),2023,22794
+1236,Uruguay,Wave XIII,UYU,UY24,LIS - Uruguay 2024,Continuous Household Survey (ECH),2024,23292
+680,Vietnam,Wave VI,VND,VN05,LIS - Vietnam 2005,Vietnam Household Living Standards Survey (VHLSS),2005,9189
+681,Vietnam,Wave VII,VND,VN07,LIS - Vietnam 2007,Vietnam Household Living Standards Survey (VHLSS),2007,9189
+682,Vietnam,Wave VIII,VND,VN09,LIS - Vietnam 2009,Vietnam Household Living Standards Survey (VHLSS),2009,9398
+449,Vietnam,Wave VIII,VND,VN11,LIS - Vietnam 2011,Vietnam Household Living Standards Survey (VHLSS),2011,9396
+448,Vietnam,Wave IX,VND,VN13,LIS - Vietnam 2013,Vietnam Household Living Standards Survey (VHLSS),2013,9393
