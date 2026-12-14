@@ -59,7 +59,11 @@ def check_acronyms(surveys):
     else:
         print(f"{len(missing)} survey names need an acronym:")
         print(missing[["country", "survey_name"]].to_string(index=False))
-        missing[["country", "survey_name"]].assign(survey_acronym="").to_csv(
+        codes = acronyms.drop_duplicates("country").set_index("country")["country_code"]
+        missing[["country", "survey_name"]].assign(
+            country_code=lambda d: d["country"].map(codes),
+            survey_acronym="")[["country_code", "country", "survey_name",
+                                "survey_acronym"]].to_csv(
             MISSING_ACRONYMS, index=False, encoding="utf-8")
 
     if not unused.empty:

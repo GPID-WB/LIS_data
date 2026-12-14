@@ -69,7 +69,8 @@ old["survey_name"] = [RENAMES.get((c, n), n)
                       for c, n in zip(old["country"], old["name_clean"])]
 old["survey_acronym"] = old["survey_acronym"].str.strip()
 
-mapping = old[["country", "survey_name", "survey_acronym"]].drop_duplicates()
+cols = ["country_code", "country", "survey_name", "survey_acronym"]
+mapping = old[cols].drop_duplicates()
 conflicts = mapping[mapping.duplicated(["country", "survey_name"], keep=False)]
 if not conflicts.empty:
     print("WARNING: conflicting acronyms:")

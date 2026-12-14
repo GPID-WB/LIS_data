@@ -204,30 +204,8 @@ library(data.table)
 library(collapse)
 library(readstata13)
 
-## For a Full Run
-silc <- c("at","be","bg","cz","dk","ee","fi","fr","de","gr","hu","is","ie","it","lt","lu","nl","no","pl","ro","rs","sk","si","es","se","ch","uk")
-nosilc <- c("au","br","ca","cl","cn","co","do","ge","gt","in","il","ci","jp","ml","mx","ps","pa","py","pe","ru","za","kr","tw","us","uy","vn")
 
-# Build years from 1963 to the current year and extract last two digits
-years_full <- 1963:as.numeric(format(Sys.Date(), "%Y"))
-yrs <- formatC(years_full %% 100, width = 2, flag = "0") # "63", "64", ..., "24"
-
-# Combine countries
-countries <- c(silc, nosilc)
-
-# Build surveys: for each country and each two-digit year, create strings like "at63h"
-surveys <- as.vector(outer(countries, yrs, FUN = function(c, y) paste0(c, y, "h")))
-
-# ## For Sample Data:
-# surveys <- c("us14ih.dta", "us16ih.dta", "us18ih.dta", "it14ih.dta", "it16ih.dta", "it20ih.dta", "mx16ih.dta", "mx14ih.dta", "mx18ih.dta")
-#
-# surveys <- c("us14ih.dta", "us15ih.dta", "us16ih.dta", "us17ih.dta", "us18ih.dta",
-#              "it14ih.dta", "it15ih.dta", "it16ih.dta", "it17ih.dta", "it20ih.dta",
-#              "mx16ih.dta", "mx15ih.dta", "mx14ih.dta",  "mx17ih.dta", "mx18ih.dta")
-#
-# path <- "E:/PovcalNet/01.personal/wb535623/PIP/LIS_data/01.programs/SampleData"
-#
-# surveys <- lapply(surveys, \(x) fs::path(path, x))
+surveys <- c() # SURVEY_LIST: 00.prepare_surveylist.py fills in this line
 
 ## For Testing in a few surveys only
 # surveys <- c("hu09h","hu10h","hu11h","hu12h","hu13h","hu14h","hu15h","lu10h")

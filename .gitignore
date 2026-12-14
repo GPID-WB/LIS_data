@@ -1,1 +1,8 @@
 *.dtasig
+
+# temp files for open Excel workbooks
+\~\$*
+__pycache__/
+
+wb_1000bin_append*
+02.data/work/*
