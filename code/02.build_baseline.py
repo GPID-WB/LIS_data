@@ -10,7 +10,7 @@ The bins are stored as DLW has them, i.e. already adjusted: euro rounds in the
 pre-euro national currency (CPI cur_adj) and ISR before 1992 multiplied by 1000.
 
 Output (paths relative to the repo root):
-  02.data/baseline/LIS_baseline_<YYYYMMDD>.dta
+  work/LIS_baseline_<YYYYMMDD>.dta
       code year survname version bin welfare weight
       (version = DLW folder the bins come from, e.g. USA_2016_CPS-ASEC-LIS_V01_M_V06_A_GMD)
 """
@@ -25,8 +25,7 @@ import pandas as pd
 from lis_pfw import datalib, lis_rounds, load_pfw
 
 
-WORK_DIR = "02.data/work"
-BASELINE_OUT = f"{WORK_DIR}/LIS_baseline_{date.today():%Y%m%d}.dta"
+BASELINE_OUT = f"work/LIS_baseline_{date.today():%Y%m%d}.dta"
 WORKERS = 8
 
 
@@ -75,7 +74,6 @@ def main():
         for code, year, survname, err in failed:
             print(f"  {code} {year} {survname}: {err}")
 
-    os.makedirs(BASELINE_DIR, exist_ok=True)
     baseline.to_stata(BASELINE_OUT, write_index=False,
                       data_label="LIS rounds in DLW (GMD BIN), one row per bin")
     print(f"\n{len(loaded)} of {len(rounds)} rounds, {len(baseline):,} bins, written to {BASELINE_OUT}")

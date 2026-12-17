@@ -1,4 +1,6 @@
 country_code,country,survey_name,survey_acronym
+ARG,Argentina,Permanent Household Survey (EPH) - Annual Urban Household Survey (EAHU),EAHU-LIS
+ARG,Argentina,"Permanent Household Survey (EPH), Total Urban",EPH-LIS
 AUS,Australia,Income Distribution Survey,IDS-LIS
 AUS,Australia,Income and Housing Survey,IHS-LIS
 AUS,Australia,Survey of Income and Housing (SIH),SIH-LIS
@@ -76,6 +78,7 @@ SRB,Serbia,Household Budget Survey (HBS),HBS-LIS
 SVK,Slovakia,Microcensus,MC-LIS
 SVK,Slovakia,Survey on Income and Living Conditions (SILC),SILC-LIS
 SVN,Slovenia,Household Budget Survey (HBS),HBS-LIS
+SVN,Slovenia,Survey on Income and Living Conditions (SILC),SILC-LIS
 ZAF,South Africa,National Income Dynamics Study (NIDS),NIDS-LIS
 ZAF,South Africa,Income and Expenditure Survey (IES),IES-LIS
 KOR,South Korea,Household Income and Expenditure Survey (HIES) and Farm Household Income and Expenditure Survey (FHES),HIES-FHES-LIS

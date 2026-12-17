@@ -1,11 +1,9 @@
 """Compare the LIS download with the DLW baseline: which rounds are new or revised.
 
-Replaces 02.LIS_organize_output.do, 03.LIS_compare_dlw.do and 04.Append_new_LIS_bases.do.
-
 1. Load the LIS download (the long CSV written by 01.LIS_1000bins.R) and keep
    the rounds 00.prepare_surveylist.py requests (lis_pfw.requested_rounds):
    the download may hold more, e.g. the EU-SILC-era rounds we don't use.
-2. Put it on the DLW basis, as 02.LIS_organize_output.do did:
+2. Put it on the DLW basis:
      * euro rounds back to the pre-euro national currency: welfare / cur_adj
        (CPI file, datalevel 2)
      * ISR before 1992: welfare * 1000
@@ -27,17 +25,16 @@ Each round gets a status:
   not_requested    in the download, but not a round we use: ignored
 Only new and revised rounds go to the upload file.
 
-Outputs (paths relative to the repo root):
-  02.data/comparison/LIS_comparison_<YYYYMMDD>.csv
+Outputs:
+  work/LIS_comparison_<YYYYMMDD>.csv
       one row per round: status, notes, and for revised rounds the size of
       the change (largest relative bin difference, mean and Gini ratios)
-  02.data/comparison/LIS_upload_<YYYYMMDD>.dta
-      bins of the new and revised rounds, on the DLW basis, for the upload
-      (05.upload_to_primus.do) and for sharing:
+  work/LIS_upload_<YYYYMMDD>.dta
+      bins of the new and revised rounds, on the DLW basis, for the upload:
       code year survname status bins welfare weight share min max
 
 Usage:
-  python 01.programs/03.compare_baseline.py [--input CSV] [--baseline DTA]
+  python code/03.compare_baseline.py [--input CSV] [--baseline DTA]
   (default: the newest wb_1000bin_append_<MonYYYY>.csv and LIS_baseline_<YYYYMMDD>.dta)
 """
 

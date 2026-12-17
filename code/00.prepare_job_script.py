@@ -20,12 +20,11 @@ from datetime import date
 from lis_pfw import ISO2, load_pfw, requested_rounds
 
 
-SURVEYLIST_DTA = "02.data/surveylist.dta"
-LIS_SCRIPT = "01.programs/01.LIS_1000bins.R"
+LIS_SCRIPT = "code/01.LIS_1000bins.R"
 # the template line in LIS_SCRIPT that gets replaced by the list
 TEMPLATE_LINE = "surveys <- c() # SURVEY_LIST: 00.prepare_surveylist.py fills in this line"
 # same month-year stamp as the CSV that the R script writes (Jan2026, ...)
-LIS_SCRIPT_OUT = f"02.data/01.LIS_1000bins_{date.today():%b%Y}.R"
+LIS_SCRIPT_OUT = f"work/01.LIS_1000bins_{date.today():%b%Y}.R"
 
 
 def dataset_name(code, year):
@@ -59,7 +58,6 @@ def main():
     current_year = date.today().year
 
     lis = requested_rounds(load_pfw(), current_year)
-    lis.to_stata(SURVEYLIST_DTA, write_index=False)
 
     names = list(dict.fromkeys(dataset_name(c, y) for c, y in zip(lis["code"], lis["year"])))
     write_lis_script(names)

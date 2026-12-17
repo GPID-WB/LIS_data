@@ -4,7 +4,7 @@ Replaces the loop of 05.upload_to_primus.do: instead of looping over a status
 file, the do-file lists every round explicitly, one block per round:
 
     use the round's bins from LIS_upload_<YYYYMMDD>.dta (03.compare_baseline.py)
-    primus_gmdupload, country() year() survey() <version> $common_opts
+    primus_gmdupload, country() year() survey() <version> `common_opts'
 
   new      -> verm(01) vera(01)
   revised  -> auto
@@ -18,11 +18,11 @@ pfwid() is the CPI version currently in DLW, i.e. the one 03.compare_baseline.py
 checked the rounds against (override with --pfwid).
 
 Output (path relative to the repo root):
-  02.data/comparison/LIS_upload_<YYYYMMDD>.do   (same date as the .dta it reads)
+  work/LIS_upload_<YYYYMMDD>.do   (same date as the .dta it reads)
 
 Usage:
-  python 01.programs/04.prepare_upload_script.py [--input DTA] [--pfwid ID]
-  (default: the newest 02.data/comparison/LIS_upload_<YYYYMMDD>.dta)
+  code/04.prepare_upload_script.py [--input DTA] [--pfwid ID]
+  (default: the newest work/LIS_upload_<YYYYMMDD>.dta)
 """
 
 import argparse
@@ -37,7 +37,7 @@ import pandas as pd
 from lis_pfw import datalib
 
 
-UPLOAD_DIR = "02.data/comparison"
+WORK_DIR = "work"
 
 # as in 05.upload_to_primus.do, without pfwid (added from DLW or --pfwid)
 COMMON_OPTS = ("welfare(welfare) welfaretype(INC) weight(weight) weighttype(FW) "
@@ -47,10 +47,10 @@ VERSION_OPTS = {"new": "verm(01) vera(01)", "revised": "auto"}
 
 
 def newest_upload():
-    dated = [(m.group(1), f) for f in glob.glob(f"{UPLOAD_DIR}/LIS_upload_*.dta")
+    dated = [(m.group(1), f) for f in glob.glob(f"{WORK_DIR}/LIS_upload_*.dta")
              if (m := re.fullmatch(r"LIS_upload_(\d{8})\.dta", os.path.basename(f)))]
     if not dated:
-        raise FileNotFoundError(f"no LIS_upload_<YYYYMMDD>.dta in {UPLOAD_DIR}")
+        raise FileNotFoundError(f"no LIS_upload_<YYYYMMDD>.dta in {WORK_DIR}")
     return max(dated)[1]
 
 
@@ -65,7 +65,7 @@ def do_file(upload_dta, rounds, pfwid):
     n = len(rounds)
     lines = [
         f"// Upload of {n} LIS rounds to DLW",
-        f"// written by 01.programs/04.prepare_upload_script.py on {datetime.now():%d %b %Y %H:%M}",
+        f"// written by code/04.prepare_upload_script.py on {datetime.now():%d %b %Y %H:%M}",
         f"// from {os.path.basename(upload_dta)}",
         "//",
         "// Stops at the first failed upload: to resume, run the header (down to the",

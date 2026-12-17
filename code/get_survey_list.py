@@ -3,9 +3,9 @@ import requests
 
 
 LIS_METIS_URL = "https://devwww.lisdatacenter.org/frontend"
-SURVEY_LIST = "02.data/_aux/survey_list.csv"
-ACRONYMS = "02.data/_aux/survey_acronyms.csv"
-MISSING_ACRONYMS = "02.data/_aux/survey_acronyms_missing.csv"
+SURVEY_LIST = "_aux/survey_list.csv"
+ACRONYMS = "_aux/survey_acronyms.csv"
+MISSING_ACRONYMS = "work/survey_acronyms_missing.csv"
 
 
 def read_survey_extra_info(id):
